@@ -1,0 +1,189 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>에어컨 전기요금 계산기 – 소비전력·사용시간별 월 전기세 (한전 주택용 누진제 기준) | 전기세 계산소</title><meta name="description" content="에어컨 소비전력(W), 하루 사용시간, 한 달 사용일수를 넣으면 에어컨 때문에 늘어나는 월 전기요금을 계산합니다. 한전 주택용 누진제(200·400kWh, 7~8월 300·450kWh), 기후환경요금, 연료비조정요금, 부가세, 전력산업기반기금을 반영합니다. 저압(단독·">
+<link rel="canonical" href="https://denis79420-dotcom.github.io/appliance-bill/p/2026-12-07-1ab5d4.html"><style>body{margin:0;font-family:'Pretendard','Malgun Gothic',sans-serif;color:#222;background:#f7f8fb;line-height:1.75}
+header{background:#2d3a8c;color:#fff;padding:18px 20px}header a{color:#fff;text-decoration:none;font-weight:700;font-size:20px}
+header p{margin:4px 0 0;opacity:.85;font-size:14px}main{max-width:820px;margin:0 auto;padding:20px}
+article,.card{background:#fff;border-radius:12px;padding:22px;margin:14px 0;box-shadow:0 1px 3px #0001}
+.card h3{margin:0 0 6px}.card a{color:#2d3a8c;text-decoration:none}.meta{color:#888;font-size:13px}
+table{border-collapse:collapse;width:100%;margin:12px 0}th,td{border:1px solid #e3e5ee;padding:8px}th{background:#eef1ff}
+.disc{background:#fff7e6;border:1px solid #ffd591;padding:10px;border-radius:8px;font-size:14px}
+.prod{border:1px solid #e3e5ee;border-radius:10px;padding:12px;margin:10px 0;display:flex;gap:12px;align-items:center}
+.prod img{width:90px;height:90px;object-fit:cover;border-radius:8px}.btn{display:inline-block;background:#2d3a8c;color:#fff!important;padding:6px 14px;border-radius:6px;text-decoration:none}
+.tool{border:2px solid #2d3a8c;border-radius:12px;padding:16px;margin:14px 0;background:#fbfcff}
+input,select,button{font-size:16px;padding:8px;margin:4px 0;border-radius:6px;border:1px solid #ccd}button{background:#2d3a8c;color:#fff;border:0;cursor:pointer}
+footer{text-align:center;color:#999;font-size:13px;padding:30px}footer a{color:#999;margin:0 6px}</style></head><body>
+<header><a href="https://denis79420-dotcom.github.io/appliance-bill/">전기세 계산소</a><p>가전 모델별 전기요금을 1분 만에 계산해 보세요</p></header>
+<main><article><h1>에어컨 전기요금 계산기 – 소비전력·사용시간별 월 전기세 (한전 주택용 누진제 기준)</h1><p class=meta>2026-12-07</p><div class="tool"><style>
+#acc-calc{max-width:640px;margin:0 auto;font-family:-apple-system,BlinkMacSystemFont,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;color:#1f2937;line-height:1.5}
+#acc-calc *{box-sizing:border-box}
+#acc-calc .acc-box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:14px;padding:16px;margin-bottom:14px}
+#acc-calc h3{margin:0 0 10px;font-size:17px}
+#acc-calc label{display:block;font-size:13px;font-weight:600;margin:10px 0 4px;color:#374151}
+#acc-calc input,#acc-calc select{width:100%;padding:11px 12px;font-size:16px;border:1px solid #cbd5e1;border-radius:10px;background:#fff}
+#acc-calc input:focus,#acc-calc select:focus{outline:2px solid #38bdf8;border-color:#38bdf8}
+#acc-calc .acc-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#acc-calc .acc-hint{font-size:12px;color:#6b7280;margin-top:3px}
+#acc-calc .acc-btns{display:flex;gap:8px;margin-top:14px}
+#acc-calc button{flex:1;padding:13px;font-size:16px;font-weight:700;border:0;border-radius:10px;cursor:pointer}
+#acc-calc .acc-go{background:#0284c7;color:#fff}
+#acc-calc .acc-reset{background:#e2e8f0;color:#334155;flex:0 0 30%}
+#acc-calc details{margin-top:12px;font-size:14px}
+#acc-calc summary{cursor:pointer;font-weight:600;color:#0369a1}
+#acc-calc .acc-main{background:#0c4a6e;color:#fff;border-radius:14px;padding:18px;text-align:center;margin-bottom:12px}
+#acc-calc .acc-main small{display:block;opacity:.85;font-size:13px}
+#acc-calc .acc-main strong{display:block;font-size:32px;margin:4px 0}
+#acc-calc .acc-cards{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
+#acc-calc .acc-card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:10px;text-align:center}
+#acc-calc .acc-card span{display:block;font-size:12px;color:#64748b}
+#acc-calc .acc-card b{font-size:17px}
+#acc-calc table{width:100%;border-collapse:collapse;font-size:14px;background:#fff}
+#acc-calc th,#acc-calc td{border-bottom:1px solid #e2e8f0;padding:7px 8px;text-align:right}
+#acc-calc th:first-child,#acc-calc td:first-child{text-align:left}
+#acc-calc thead th{background:#f1f5f9;font-size:13px}
+#acc-calc .acc-warn{background:#fef9c3;border:1px solid #fde047;border-radius:10px;padding:10px;font-size:13px;margin-top:10px}
+#acc-calc .acc-err{color:#b91c1c;font-weight:600;font-size:14px}
+@media(max-width:420px){#acc-calc .acc-grid{grid-template-columns:1fr}#acc-calc .acc-main strong{font-size:28px}}
+</style>
+
+<div id="acc-calc">
+  <div class="acc-box">
+    <h3>❄️ 에어컨 사용 조건</h3>
+    <label for="acc-preset">에어컨 종류 (예시 값, 제품 라벨 확인 권장)</label>
+    <select id="acc-preset">
+      <option value="">직접 입력</option>
+      <option value="500">창문형 (냉방 약 500W)</option>
+      <option value="600">벽걸이 6평형 (약 600W)</option>
+      <option value="800">벽걸이 9평형 (약 800W)</option>
+      <option value="1600">스탠드 16평형 (약 1,600W)</option>
+      <option value="2300">투인원 스탠드+벽걸이 (약 2,300W)</option>
+    </select>
+
+    <div class="acc-grid">
+      <div>
+        <label for="acc-watt">냉방 소비전력 (W)</label>
+        <input id="acc-watt" type="number" inputmode="decimal" min="0" value="1600">
+      </div>
+      <div>
+        <label for="acc-units">에어컨 대수</label>
+        <input id="acc-units" type="number" inputmode="numeric" min="1" value="1">
+      </div>
+      <div>
+        <label for="acc-hours">하루 사용시간 (시간)</label>
+        <input id="acc-hours" type="number" inputmode="decimal" min="0" max="24" step="0.5" value="6">
+      </div>
+      <div>
+        <label for="acc-days">한 달 사용일수 (일)</label>
+        <input id="acc-days" type="number" inputmode="numeric" min="0" max="31" value="30">
+      </div>
+    </div>
+    <label for="acc-load">평균 가동률 (%)</label>
+    <input id="acc-load" type="number" inputmode="decimal" min="1" max="100" value="60">
+    <div class="acc-hint">인버터 에어컨은 설정온도에 도달하면 출력이 줄어 평균 40~70% 정도로 쓰는 경우가 많습니다. 정속형이거나 계속 강하게 틀면 높게 입력하세요.</div>
+  </div>
+
+  <div class="acc-box">
+    <h3>🏠 우리 집 조건</h3>
+    <label for="acc-base">에어컨을 뺀 월 전기 사용량 (kWh)</label>
+    <input id="acc-base" type="number" inputmode="decimal" min="0" value="250">
+    <div class="acc-hint">고지서의 평소(에어컨 안 쓰는 달) 사용량을 넣으세요. 모르면 200~300kWh가 일반적입니다.</div>
+    <div class="acc-grid">
+      <div>
+        <label for="acc-season">적용 시기</label>
+        <select id="acc-season">
+          <option value="summer" selected>하계 (7~8월)</option>
+          <option value="winter">동계 (12~2월)</option>
+          <option value="other">기타 (3~6월, 9~11월)</option>
+        </select>
+      </div>
+      <div>
+        <label for="acc-volt">계약 종류</label>
+        <select id="acc-volt">
+          <option value="low" selected>주택용 저압 (단독·다세대)</option>
+          <option value="high">주택용 고압 (아파트 등)</option>
+        </select>
+      </div>
+    </div>
+    <details>
+      <summary>세부 단가 수정 (분기마다 바뀔 수 있음)</summary>
+      <div class="acc-grid">
+        <div>
+          <label for="acc-clim">기후환경요금 (원/kWh)</label>
+          <input id="acc-clim" type="number" inputmode="decimal" step="0.1" value="9">
+        </div>
+        <div>
+          <label for="acc-fuel">연료비조정단가 (원/kWh)</label>
+          <input id="acc-fuel" type="number" inputmode="decimal" step="0.1" value="5">
+        </div>
+      </div>
+      <div class="acc-hint">기본값은 2026년 4분기 기준(기후환경 9.0원, 연료비조정 +5.0원)입니다. 고지서 값과 다르면 직접 고쳐 넣으세요.</div>
+    </details>
+    <div class="acc-btns">
+      <button type="button" class="acc-go" id="acc-go">계산하기</button>
+      <button type="button" class="acc-reset" id="acc-reset">초기화</button>
+    </div>
+  </div>
+
+  <div id="acc-out" aria-live="polite"></div>
+</div>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var RATES={
+    low:{b:[910,1600,7300],e:[120,214.6,307.3],su:736.2},
+    high:{b:[730,1260,6060],e:[105,174,242.3],su:601.3}
+  };
+  var FUND=0.027, VAT=0.10;
+  var STAGE_NAME=["1단계","2단계","3단계","슈퍼유저(1,000kWh 초과)"];
+  var DEFAULTS={watt:1600,units:1,hours:6,days:30,load:60,base:250,clim:9,fuel:5};
+
+  function won(n){return Math.round(n).toLocaleString('ko-KR')+'원'}
+  function num(id){var v=parseFloat($(id).value);return isNaN(v)?NaN:v}
+
+  function bill(kwh,season,volt,clim,fuel){
+    var r=RATES[volt];
+    var lim=season==='summer'?[300,450]:[200,400];
+    var hasSU=(season==='summer'||season==='winter');
+    kwh=Math.max(0,kwh);
+    var t1=Math.min(kwh,lim[0]);
+    var t2=Math.min(Math.max(kwh-lim[0],0),lim[1]-lim[0]);
+    var cap=hasSU?1000:Infinity;
+    var t3=Math.max(Math.min(kwh,cap)-lim[1],0);
+    var t4=hasSU?Math.max(kwh-1000,0):0;
+    var energy=t1*r.e[0]+t2*r.e[1]+t3*r.e[2]+t4*r.su;
+    var stage=kwh<=lim[0]?0:(kwh<=lim[1]?1:(t4>0?3:2));
+    var base=r.b[Math.min(stage,2)];
+    var climate=kwh*clim, fuelc=kwh*fuel;
+    var sub=Math.floor(base+energy+climate+fuelc);
+    var vat=Math.round(sub*VAT);
+    var fund=Math.floor(sub*FUND/10)*10;
+    var total=Math.floor((sub+vat+fund)/10)*10;
+    return {kwh:kwh,stage:stage,base:base,energy:energy,climate:climate,fuel:fuelc,sub:sub,vat:vat,fund:fund,total:total};
+  }
+
+  function calc(){
+    var out=$('acc-out');
+    var w=num('acc-watt'),u=num('acc-units'),h=num('acc-hours'),d=num('acc-days'),ld=num('acc-load'),
+        b=num('acc-base'),cl=num('acc-clim'),fu=num('acc-fuel');
+    var season=$('acc-season').value, volt=$('acc-volt').value;
+    if([w,u,h,d,ld,b,cl,fu].some(isNaN)||w<0||u<1||h<0||h>24||d<0||d>31||ld<=0||ld>100||b<0){
+      out.innerHTML='<div class="acc-box acc-err">입력값을 확인해 주세요. (사용시간 0~24, 사용일수 0~31, 가동률 1~100)</div>';
+      return;
+    }
+    var acKwh=w/1000*u*h*d*(ld/100);
+    var without=bill(b,season,volt,cl,fu);
+    var withAc=bill(b+acKwh,season,volt,cl,fu);
+    var extra=withAc.total-without.total;
+    var totalHours=h*d*u;
+    var perHour=totalHours>0?extra/totalHours:0;
+    var perDay=d>0?extra/d:0;
+
+    var hourKwhMonth=w/1000*u*d*(ld/100);
+    var cut=bill(Math.max(b+acKwh-hourKwhMonth,0),season,volt,cl,fu);
+    var saved=Math.max(withAc.total-cut.total,0);
+
+    var html='';
+    html+='<div class="acc-main"><small>에어컨 때문에 늘어나는 월 전기요금</small><strong>'+won(extra)+'</strong><small>월 에어컨 사용량 약 '+acKwh.toFixed(1)</div></article></main>
+<footer>© 2026 전기세 계산소 · <a href="https://denis79420-dotcom.github.io/appliance-bill/about.html">소개</a>
+<a href="https://denis79420-dotcom.github.io/appliance-bill/privacy.html">개인정보처리방침</a><a href="https://denis79420-dotcom.github.io/appliance-bill/contact.html">문의</a></footer></body></html>
