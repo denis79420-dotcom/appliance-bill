@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://denis79420-dotcom.github.io/appliance-bill/sitemap.xml
