@@ -1,0 +1,225 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>전기요금 누진제 계산기 – 2026년 한전 주택용 기준, 가전 추가 요금까지 한 번에 | 전기세 계산소</title><meta name="description" content="월 사용량(kWh)을 넣으면 한전 주택용 누진 3단계(저압·고압, 하계·동계 반영)로 청구 예상액을 계산합니다. 제습기, 에어컨, 전기장판, 서큘레이터 같은 가전의 전력(W)과 사용 시간을 넣으면, 그 가전 때문에 늘어나는 한 달 전기요금도 알 수 있습니다. 기본요금,">
+<link rel="canonical" href="https://denis79420-dotcom.github.io/appliance-bill/p/2026-12-07-3a2cda.html"><style>body{margin:0;font-family:'Pretendard','Malgun Gothic',sans-serif;color:#222;background:#f7f8fb;line-height:1.75}
+header{background:#2d3a8c;color:#fff;padding:18px 20px}header a{color:#fff;text-decoration:none;font-weight:700;font-size:20px}
+header p{margin:4px 0 0;opacity:.85;font-size:14px}main{max-width:820px;margin:0 auto;padding:20px}
+article,.card{background:#fff;border-radius:12px;padding:22px;margin:14px 0;box-shadow:0 1px 3px #0001}
+.card h3{margin:0 0 6px}.card a{color:#2d3a8c;text-decoration:none}.meta{color:#888;font-size:13px}
+table{border-collapse:collapse;width:100%;margin:12px 0}th,td{border:1px solid #e3e5ee;padding:8px}th{background:#eef1ff}
+.disc{background:#fff7e6;border:1px solid #ffd591;padding:10px;border-radius:8px;font-size:14px}
+.prod{border:1px solid #e3e5ee;border-radius:10px;padding:12px;margin:10px 0;display:flex;gap:12px;align-items:center}
+.prod img{width:90px;height:90px;object-fit:cover;border-radius:8px}.btn{display:inline-block;background:#2d3a8c;color:#fff!important;padding:6px 14px;border-radius:6px;text-decoration:none}
+.tool{border:2px solid #2d3a8c;border-radius:12px;padding:16px;margin:14px 0;background:#fbfcff}
+input,select,button{font-size:16px;padding:8px;margin:4px 0;border-radius:6px;border:1px solid #ccd}button{background:#2d3a8c;color:#fff;border:0;cursor:pointer}
+footer{text-align:center;color:#999;font-size:13px;padding:30px}footer a{color:#999;margin:0 6px}</style></head><body>
+<header><a href="https://denis79420-dotcom.github.io/appliance-bill/">전기세 계산소</a><p>가전 모델별 전기요금을 1분 만에 계산해 보세요</p></header>
+<main><article><h1>전기요금 누진제 계산기 – 2026년 한전 주택용 기준, 가전 추가 요금까지 한 번에</h1><p class=meta>2026-12-07</p><div class="tool"><style>
+.ebc-wrap{max-width:720px;margin:0 auto;padding:12px;font-family:-apple-system,BlinkMacSystemFont,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;color:#222;line-height:1.5;box-sizing:border-box}
+.ebc-wrap *{box-sizing:border-box}
+.ebc-card{background:#fff;border:1px solid #dde3ea;border-radius:12px;padding:16px;margin-bottom:14px}
+.ebc-card h3{margin:0 0 12px;font-size:17px}
+.ebc-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:10px}
+.ebc-f{flex:1 1 140px;min-width:0}
+.ebc-f label{display:block;font-size:13px;color:#555;margin-bottom:4px}
+.ebc-f input,.ebc-f select{width:100%;padding:11px 10px;font-size:16px;border:1px solid #c5cdd8;border-radius:8px;background:#fff}
+.ebc-f input:focus,.ebc-f select:focus{outline:2px solid #2f7de1;border-color:#2f7de1}
+.ebc-btn{width:100%;padding:14px;font-size:17px;font-weight:700;color:#fff;background:#2f7de1;border:0;border-radius:10px;cursor:pointer}
+.ebc-btn:active{background:#1f62b8}
+.ebc-btn2{width:100%;margin-top:8px;padding:11px;font-size:15px;color:#444;background:#eef1f5;border:0;border-radius:10px;cursor:pointer}
+.ebc-hint{font-size:12px;color:#777;margin:2px 0 0}
+.ebc-res{display:none}
+.ebc-big{font-size:30px;font-weight:800;color:#d9480f;margin:4px 0}
+.ebc-sub{font-size:14px;color:#555}
+.ebc-hl{background:#fff4e6;border:1px solid #ffd8a8;border-radius:10px;padding:12px;margin:10px 0}
+.ebc-tbl{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}
+.ebc-tbl td,.ebc-tbl th{padding:7px 6px;border-bottom:1px solid #e9edf2;text-align:right}
+.ebc-tbl td:first-child,.ebc-tbl th:first-child{text-align:left}
+.ebc-tbl tr.ebc-tot td{font-weight:800;border-top:2px solid #333}
+.ebc-note{font-size:12px;color:#777;margin-top:10px}
+.ebc-warn{color:#c92a2a;font-size:13px;margin-top:6px}
+@media(max-width:480px){.ebc-big{font-size:26px}}
+</style>
+
+<div class="ebc-wrap" id="ebcApp">
+  <div class="ebc-card">
+    <h3>1. 기본 조건</h3>
+    <div class="ebc-row">
+      <div class="ebc-f">
+        <label for="ebcType">주택 구분</label>
+        <select id="ebcType">
+          <option value="low">저압 (단독·빌라·다세대)</option>
+          <option value="high">고압 (단일계약 아파트)</option>
+        </select>
+      </div>
+      <div class="ebc-f">
+        <label for="ebcSeason">적용 시기</label>
+        <select id="ebcSeason">
+          <option value="other">1~6월, 9~11월</option>
+          <option value="sum">7~8월 (하계, 구간 완화)</option>
+          <option value="win">12월 (동계)</option>
+        </select>
+      </div>
+    </div>
+    <div class="ebc-row">
+      <div class="ebc-f">
+        <label for="ebcKwh">월 사용량 (kWh) – 가전 추가 전</label>
+        <input id="ebcKwh" type="number" inputmode="decimal" min="0" step="1" value="300" placeholder="예: 300">
+      </div>
+    </div>
+    <div class="ebc-row">
+      <div class="ebc-f">
+        <label for="ebcFuel">연료비조정단가 (원/kWh)</label>
+        <input id="ebcFuel" type="number" inputmode="decimal" step="0.1" value="5">
+        <p class="ebc-hint">2026년 4분기 +5원. 분기마다 바뀌니 고지서 확인</p>
+      </div>
+      <div class="ebc-f">
+        <label for="ebcClimate">기후환경요금 (원/kWh)</label>
+        <input id="ebcClimate" type="number" inputmode="decimal" step="0.1" value="9">
+        <p class="ebc-hint">고지서 기준 9원/kWh</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="ebc-card">
+    <h3>2. 가전 추가 (선택)</h3>
+    <div class="ebc-row">
+      <div class="ebc-f">
+        <label for="ebcPreset">가전 종류</label>
+        <select id="ebcPreset">
+          <option value="0,0">추가 안 함</option>
+          <option value="250,8">제습기 (약 250W)</option>
+          <option value="700,8">스탠드 에어컨 (평균 약 700W)</option>
+          <option value="450,8">벽걸이 에어컨 (평균 약 450W)</option>
+          <option value="120,8">전기장판 (평균 약 120W)</option>
+          <option value="30,10">서큘레이터 (약 30W)</option>
+          <option value="45,8">선풍기 (약 45W)</option>
+          <option value="1000,4">전기히터 (약 1,000W)</option>
+          <option value="custom">직접 입력</option>
+        </select>
+        <p class="ebc-hint">프리셋은 대략값입니다. 제품 라벨의 소비전력으로 바꿔 쓰세요.</p>
+      </div>
+    </div>
+    <div class="ebc-row">
+      <div class="ebc-f">
+        <label for="ebcW">소비전력 (W)</label>
+        <input id="ebcW" type="number" inputmode="decimal" min="0" step="1" value="0">
+      </div>
+      <div class="ebc-f">
+        <label for="ebcH">하루 사용 (시간)</label>
+        <input id="ebcH" type="number" inputmode="decimal" min="0" max="24" step="0.5" value="0">
+      </div>
+    </div>
+    <div class="ebc-row">
+      <div class="ebc-f">
+        <label for="ebcD">한 달 사용 (일)</label>
+        <input id="ebcD" type="number" inputmode="numeric" min="0" max="31" step="1" value="30">
+      </div>
+      <div class="ebc-f">
+        <label for="ebcN">대수</label>
+        <input id="ebcN" type="number" inputmode="numeric" min="1" max="20" step="1" value="1">
+      </div>
+    </div>
+  </div>
+
+  <button class="ebc-btn" id="ebcGo" type="button">전기요금 계산하기</button>
+  <button class="ebc-btn2" id="ebcReset" type="button">초기화</button>
+
+  <div class="ebc-card ebc-res" id="ebcRes" aria-live="polite" style="margin-top:14px">
+    <h3>계산 결과</h3>
+    <div class="ebc-sub" id="ebcLbl1">예상 청구액</div>
+    <div class="ebc-big" id="ebcTotal">0원</div>
+    <div class="ebc-sub" id="ebcTier"></div>
+    <div class="ebc-hl" id="ebcAppBox" style="display:none"></div>
+    <table class="ebc-tbl" id="ebcTbl"></table>
+    <div class="ebc-warn" id="ebcWarn"></div>
+    <p class="ebc-note">※ 참고용 예상액입니다. 복지·대가족 할인, TV 수신료, 검침일 차이, 에너지캐시백 등은 반영하지 않아 실제 고지서와 다를 수 있습니다. 요금표 기준: 한전 주택용 전력(2023.11.9 시행, 이후 동결).</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  var RATES={
+    low:{base:[910,1600,7300],unit:[120,214.6,307.3],su:736.2},
+    high:{base:[730,1260,6060],unit:[105,174,242.3],su:null}
+  };
+  var $=function(id){return document.getElementById(id);};
+  function won(n){return Math.round(n).toLocaleString('ko-KR')+'원';}
+  function num(id,def){var v=parseFloat($(id).value);return isNaN(v)?def:v;}
+
+  function limits(season){return season==='sum'?[300,450]:[200,400];}
+
+  function calc(kwh,o){
+    var r=RATES[o.type],lim=limits(o.season);
+    var out={kwh:kwh,tier:0,base:0,energy:0,climate:0,fuel:0,sum:0,vat:0,fund:0,total:0,su:0,lim:lim};
+    if(kwh<=0){return out;}
+    var t1=Math.min(kwh,lim[0]);
+    var t2=Math.max(0,Math.min(kwh,lim[1])-lim[0]);
+    var t3=Math.max(0,kwh-lim[1]);
+    var su=0;
+    if(o.season!=='other' && r.su && kwh>1000){su=kwh-1000;t3=t3-su;}
+    out.su=su;
+    out.energy=t1*r.unit[0]+t2*r.unit[1]+t3*r.unit[2]+su*(r.su||0);
+    if(kwh<=lim[0]){out.tier=1;}else if(kwh<=lim[1]){out.tier=2;}else{out.tier=3;}
+    out.base=r.base[out.tier-1];
+    out.climate=kwh*o.cl;
+    out.fuel=kwh*o.fu;
+    out.sum=Math.floor(out.base+out.energy+out.climate+out.fuel);
+    out.vat=Math.round(out.sum*0.10);
+    out.fund=Math.floor(out.sum*0.027/10)*10;
+    out.total=Math.floor((out.sum+out.vat+out.fund)/10)*10;
+    return out;
+  }
+
+  function row(a,b){return '<tr><td>'+a+'</td><td>'+b+'</td></tr>';}
+
+  function run(){
+    var o={type:$('ebcType').value,season:$('ebcSeason').value,cl:num('ebcClimate',9),fu:num('ebcFuel',5)};
+    var kwh=Math.max(0,num('ebcKwh',0));
+    var w=Math.max(0,num('ebcW',0)),h=Math.min(24,Math.max(0,num('ebcH',0))),d=Math.min(31,Math.max(0,num('ebcD',0))),n=Math.max(1,Math.floor(num('ebcN',1)));
+    var appKwh=w*h*d*n/1000;
+    var hasApp=appKwh>0;
+    var b0=calc(kwh,o);
+    var b1=hasApp?calc(kwh+appKwh,o):b0;
+    var show=b1;
+    $('ebcRes').style.display='block';
+    $('ebcLbl1').textContent=hasApp?'가전 추가 후 예상 청구액 (총 '+(kwh+appKwh).toFixed(1)+'kWh)':'예상 청구액 ('+kwh+'kWh)';
+    $('ebcTotal').textContent=won(show.total);
+
+    var tierNames=['','1단계','2단계','3단계'];
+    var t=show.tier?('적용 구간: '+tierNames[show.tier]):'사용량이 0입니다.';
+    if(show.tier&&show.tier<3){
+      var nextLim=show.tier===1?show.lim[0]:show.lim[1];
+      t+=' · 다음 단계까지 '+(nextLim-show.kwh).toFixed(1)+'kWh 남음';
+    }
+    if(show.su>0){t+=' · 1,000kWh 초과분 슈퍼유저 요금 적용';}
+    $('ebcTier').textContent=t;
+
+    var box=$('ebcAppBox');
+    if(hasApp){
+      var diff=b1.total-b0.total;
+      var per=diff/appKwh;
+      box.style.display='block';
+      box.innerHTML='<b>이 가전이 늘리는 한 달 전기요금: 약 '+won(diff)+'</b><br>'+
+        '추가 사용량 '+appKwh.toFixed(1)+'kWh (하루 약 '+(appKwh/Math.max(d,1)).toFixed(2)+'kWh)<br>'+
+        '실질 단가 약 '+won(per)+'/kWh · 가전 추가 전 '+won(b0.total)+' → 추가 후 '+won(b1.total)+
+        (b1.tier>b0.tier?'<br><span style="color:#c92a2a">⚠ 누진 구간이 '+tierNames[b0.tier]+'에서 '+tierNames[b1.tier]+'로 올라갑니다.</span>':'');
+    }else{
+      box.style.display='none';
+    }
+
+    var html='<tr><th>항목</th><th>금액</th></tr>'+
+      row('기본요금',won(show.base))+
+      row('전력량요금',won(show.energy))+
+      row('기후환경요금',won(show.climate))+
+      row('연료비조정요금',won(show.fuel))+
+      row('전기요금계',won(show.sum))+
+      row('부가가치세(10%)',won(show.vat))+
+      row('전력산업기반기금(2.7%)',won(show.fund))+
+      '<tr class="ebc-tot"><td>청구금액(10원 미만 절사)</td><td>'+won(show.total)+'</td></tr>';
+    $('ebcTbl').innerHTML=html;
+
+    var warn='';
+    if(o.type</div></article></main>
+<footer>© 2026 전기세 계산소 · <a href="https://denis79420-dotcom.github.io/appliance-bill/about.html">소개</a>
+<a href="https://denis79420-dotcom.github.io/appliance-bill/privacy.html">개인정보처리방침</a><a href="https://denis79420-dotcom.github.io/appliance-bill/contact.html">문의</a></footer></body></html>
