@@ -1,0 +1,219 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>전기장판 전기요금 계산기 – 소비전력·사용시간별 한 달 전기세 (싱글·더블, 한전 주택용 누진제 2026) | 전기세 계산소</title><meta name="description" content="전기장판의 소비전력(W)과 하루 사용시간을 넣으면 한 달 전기요금을 바로 계산합니다. 한전 주택용 누진제와 기후환경요금, 연료비조정요금, 부가세, 전력기금을 반영합니다. 기존 가구 사용량에 더해 구간이 바뀌는 효과까지 보여 주고, 사용시간별 비교표도 제공합니다.">
+<link rel="canonical" href="https://calc.denis79.com/p/2026-12-08-ae2e66.html"><style>body{margin:0;font-family:'Pretendard','Malgun Gothic',sans-serif;color:#222;background:#f7f8fb;line-height:1.75}
+header{background:#2d3a8c;color:#fff;padding:18px 20px}header a{color:#fff;text-decoration:none;font-weight:700;font-size:20px}
+header p{margin:4px 0 0;opacity:.85;font-size:14px}main{max-width:820px;margin:0 auto;padding:20px}
+article,.card{background:#fff;border-radius:12px;padding:22px;margin:14px 0;box-shadow:0 1px 3px #0001}
+.card h3{margin:0 0 6px}.card a{color:#2d3a8c;text-decoration:none}.meta{color:#888;font-size:13px}
+table{border-collapse:collapse;width:100%;margin:12px 0}th,td{border:1px solid #e3e5ee;padding:8px}th{background:#eef1ff}
+.disc{background:#fff7e6;border:1px solid #ffd591;padding:10px;border-radius:8px;font-size:14px}
+.prod{border:1px solid #e3e5ee;border-radius:10px;padding:12px;margin:10px 0;display:flex;gap:12px;align-items:center}
+.prod img{width:90px;height:90px;object-fit:cover;border-radius:8px}.btn{display:inline-block;background:#2d3a8c;color:#fff!important;padding:6px 14px;border-radius:6px;text-decoration:none}
+.tool{border:2px solid #2d3a8c;border-radius:12px;padding:16px;margin:14px 0;background:#fbfcff}
+input,select,button{font-size:16px;padding:8px;margin:4px 0;border-radius:6px;border:1px solid #ccd}button{background:#2d3a8c;color:#fff;border:0;cursor:pointer}
+footer{text-align:center;color:#999;font-size:13px;padding:30px}footer a{color:#999;margin:0 6px}</style></head><body>
+<header><a href="https://calc.denis79.com/">전기세 계산소</a><p>가전 모델별 전기요금을 1분 만에 계산해 보세요</p></header>
+<main><article><h1>전기장판 전기요금 계산기 – 소비전력·사용시간별 한 달 전기세 (싱글·더블, 한전 주택용 누진제 2026)</h1><p class=meta>2026-12-08</p><div class="tool"><style>
+#egj-app{max-width:640px;margin:0 auto;font-family:-apple-system,BlinkMacSystemFont,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;color:#222;line-height:1.5}
+#egj-app *{box-sizing:border-box}
+#egj-app .egj-box{background:#fff;border:1px solid #e1e4e8;border-radius:12px;padding:16px;margin-bottom:14px}
+#egj-app h3{margin:0 0 12px;font-size:17px}
+#egj-app label{display:block;font-size:14px;font-weight:600;margin:12px 0 4px}
+#egj-app input,#egj-app select{width:100%;padding:11px 12px;font-size:16px;border:1px solid #c9ced6;border-radius:8px;background:#fff}
+#egj-app .egj-row{display:flex;gap:10px}
+#egj-app .egj-row>div{flex:1;min-width:0}
+#egj-app .egj-hint{font-size:12px;color:#6a737d;margin-top:4px}
+#egj-app .egj-btns{display:flex;gap:10px;margin-top:16px}
+#egj-app button{flex:1;padding:13px;font-size:16px;font-weight:700;border:0;border-radius:8px;cursor:pointer}
+#egj-app .egj-go{background:#e8590c;color:#fff}
+#egj-app .egj-reset{background:#eceff3;color:#333;flex:0 0 90px}
+#egj-app .egj-main{background:#fff4e6;border:1px solid #ffd8a8;border-radius:12px;padding:16px;text-align:center}
+#egj-app .egj-main .egj-big{font-size:32px;font-weight:800;color:#d9480f;margin:4px 0}
+#egj-app .egj-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+#egj-app .egj-cell{background:#f6f8fa;border-radius:8px;padding:10px;text-align:center}
+#egj-app .egj-cell b{display:block;font-size:17px}
+#egj-app .egj-cell span{font-size:12px;color:#6a737d}
+#egj-app table{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}
+#egj-app th,#egj-app td{border-bottom:1px solid #e6e8eb;padding:8px 6px;text-align:right}
+#egj-app th:first-child,#egj-app td:first-child{text-align:left}
+#egj-app th{background:#f6f8fa}
+#egj-app .egj-note{font-size:12px;color:#6a737d;margin-top:10px}
+#egj-app .egj-err{color:#c92a2a;font-size:14px;margin-top:10px;display:none}
+#egj-res{display:none}
+</style>
+<div id="egj-app">
+  <div class="egj-box">
+    <h3>🔌 전기장판 정보</h3>
+    <label for="egj-preset">전기장판 크기(예시 소비전력)</label>
+    <select id="egj-preset">
+      <option value="60">무릎·소형 (약 60W)</option>
+      <option value="150" selected>싱글 (약 150W)</option>
+      <option value="200">슈퍼싱글·1.5인용 (약 200W)</option>
+      <option value="300">더블 (약 300W)</option>
+      <option value="400">퀸·대형 (약 400W)</option>
+      <option value="0">직접 입력</option>
+    </select>
+    <div class="egj-row">
+      <div>
+        <label for="egj-watt">소비전력 (W)</label>
+        <input id="egj-watt" type="number" inputmode="decimal" min="0" value="150">
+      </div>
+      <div>
+        <label for="egj-qty">사용 대수</label>
+        <input id="egj-qty" type="number" inputmode="numeric" min="1" value="1">
+      </div>
+    </div>
+    <div class="egj-hint">제품 라벨·설명서의 정격 소비전력(W)을 입력하면 가장 정확합니다.</div>
+
+    <label for="egj-mode">온도 설정 (평균 가동률)</label>
+    <select id="egj-mode">
+      <option value="100">강 – 계속 가열 (100%)</option>
+      <option value="70" selected>중상 – 온도 유지 (약 70%)</option>
+      <option value="50">중 (약 50%)</option>
+      <option value="30">약·저온 (약 30%)</option>
+      <option value="0">직접 입력</option>
+    </select>
+    <label for="egj-duty">평균 가동률 (%)</label>
+    <input id="egj-duty" type="number" inputmode="decimal" min="1" max="100" value="70">
+    <div class="egj-hint">전기장판은 설정 온도에 도달하면 히터가 꺼졌다 켜졌다 합니다. 가동률은 이 평균을 가정한 추정값입니다.</div>
+
+    <div class="egj-row">
+      <div>
+        <label for="egj-hours">하루 사용시간</label>
+        <input id="egj-hours" type="number" inputmode="decimal" min="0" max="24" step="0.5" value="8">
+      </div>
+      <div>
+        <label for="egj-days">한 달 사용일수</label>
+        <input id="egj-days" type="number" inputmode="numeric" min="1" max="31" value="30">
+      </div>
+    </div>
+  </div>
+
+  <div class="egj-box">
+    <h3>🏠 요금 기준</h3>
+    <label for="egj-base">전기장판 빼고 우리 집 월 사용량 (kWh)</label>
+    <input id="egj-base" type="number" inputmode="decimal" min="0" value="250">
+    <div class="egj-hint">누진제 때문에 기존 사용량에 따라 추가 요금이 달라집니다. 고지서의 '사용량(kWh)'에서 대략 빼서 입력하세요.</div>
+    <div class="egj-row">
+      <div>
+        <label for="egj-season">계절</label>
+        <select id="egj-season">
+          <option value="winter" selected>겨울 (12~2월)</option>
+          <option value="other">봄·가을·초겨울 (그 외)</option>
+          <option value="summer">여름 (7~8월)</option>
+        </select>
+      </div>
+      <div>
+        <label for="egj-volt">계약종별</label>
+        <select id="egj-volt">
+          <option value="low" selected>주택용 저압 (단독·빌라)</option>
+          <option value="high">주택용 고압 (아파트 등)</option>
+        </select>
+      </div>
+    </div>
+    <div class="egj-row">
+      <div>
+        <label for="egj-adj">연료비조정단가 (원/kWh)</label>
+        <input id="egj-adj" type="number" inputmode="decimal" step="0.1" value="5">
+      </div>
+      <div>
+        <label for="egj-fund">전력산업기반기금 (%)</label>
+        <input id="egj-fund" type="number" inputmode="decimal" step="0.1" value="2.7">
+      </div>
+    </div>
+    <div class="egj-hint">연료비조정단가는 분기마다 한전이 발표합니다(±5원 범위). 바뀌면 직접 수정하세요.</div>
+    <div class="egj-btns">
+      <button type="button" class="egj-go" id="egj-go">요금 계산하기</button>
+      <button type="button" class="egj-reset" id="egj-reset">초기화</button>
+    </div>
+    <div class="egj-err" id="egj-err"></div>
+  </div>
+
+  <div id="egj-res">
+    <div class="egj-main">
+      <div>전기장판으로 늘어나는 한 달 전기요금</div>
+      <div class="egj-big" id="egj-extra">0원</div>
+      <div id="egj-sub" style="font-size:14px;color:#555"></div>
+    </div>
+    <div class="egj-grid">
+      <div class="egj-cell"><b id="egj-kwh">-</b><span>한 달 사용 전력량</span></div>
+      <div class="egj-cell"><b id="egj-perday">-</b><span>하루 평균 추가 요금</span></div>
+      <div class="egj-cell"><b id="egj-perhour">-</b><span>1시간 사용 요금(평균)</span></div>
+      <div class="egj-cell"><b id="egj-unit">-</b><span>추가분 kWh당 실부담</span></div>
+      <div class="egj-cell"><b id="egj-before">-</b><span>장판 사용 전 고지서</span></div>
+      <div class="egj-cell"><b id="egj-after">-</b><span>장판 사용 후 고지서</span></div>
+    </div>
+    <div class="egj-box" style="margin-top:14px">
+      <h3>📊 하루 사용시간별 월 추가 요금</h3>
+      <table>
+        <thead><tr><th>하루 사용시간</th><th>월 사용량</th><th>월 추가 요금</th></tr></thead>
+        <tbody id="egj-tbody"></tbody>
+      </table>
+      <div class="egj-note" id="egj-save"></div>
+    </div>
+    <div class="egj-box">
+      <h3>🧾 장판 사용 후 고지서 내역</h3>
+      <table>
+        <tbody id="egj-detail"></tbody>
+      </table>
+    </div>
+  </div>
+  <div class="egj-note">※ 한전 주택용 요금표(2023.11 시행 단가 유지) 기준의 추정치입니다. 복지·대가족 할인, TV수신료, 일할계산, 아파트 관리비 배분은 반영하지 않았습니다. 실제 청구액은 고지서·한전ON에서 확인하세요.</div>
+</div>
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var RATES={
+    low:{base:[910,1600,7300],rate:[120,214.6,307.3],sup:736.2},
+    high:{base:[730,1260,6060],rate:[105,174,242.3],sup:601.3}
+  };
+  function fmt(n){return Math.round(n).toLocaleString('ko-KR')}
+  function won(n){return fmt(n)+'원'}
+  function limits(season){return season==='summer'?[300,450]:[200,400]}
+  function tierOf(k,season){var l=limits(season);return k<=l[0]?1:(k<=l[1]?2:3)}
+  function bill(k,o){
+    var R=RATES[o.volt],l=limits(o.season),t=tierOf(k,o.season);
+    var sup=(o.season!=='other');
+    var e=0,r=R.rate;
+    e+=Math.min(k,l[0])*r[0];
+    if(k>l[0])e+=(Math.min(k,l[1])-l[0])*r[1];
+    if(k>l[1]){
+      if(sup&&k>1000){e+=(1000-l[1])*r[2]+(k-1000)*R.sup}
+      else{e+=(k-l[1])*r[2]}
+    }
+    var base=R.base[t-1];
+    var energy=Math.floor(e+1e-9);
+    var climate=Math.floor(k*9+1e-9);
+    var fuel=Math.trunc(k*o.adj);
+    var sub=base+energy+climate+fuel;
+    var vat=Math.round(sub*0.1);
+    var fund=Math.floor(sub*o.fund/100/10)*10;
+    var total=Math.floor((sub+vat+fund)/10)*10;
+    return {tier:t,base:base,energy:energy,climate:climate,fuel:fuel,sub:sub,vat:vat,fund:fund,total:total};
+  }
+  function opts(){
+    return {season:$('egj-season').value,volt:$('egj-volt').value,
+      adj:parseFloat($('egj-adj').value),fund:parseFloat($('egj-fund').value)};
+  }
+  function matKwh(w,q,d,h,days){return w*q/1000*d/100*h*days}
+  $('egj-preset').addEventListener('change',function(){
+    var v=parseFloat(this.value);if(v>0)$('egj-watt').value=v;
+  });
+  $('egj-mode').addEventListener('change',function(){
+    var v=parseFloat(this.value);if(v>0)$('egj-duty').value=v;
+  });
+  function showErr(m){var e=$('egj-err');e.textContent=m;e.style.display='block';$('egj-res').style.display='none'}
+  function calc(){
+    $('egj-err').style.display='none';
+    var w=parseFloat($('egj-watt').value),q=parseFloat($('egj-qty').value),
+        d=parseFloat($('egj-duty').value),h=parseFloat($('egj-hours').value),
+        days=parseFloat($('egj-days').value),base=parseFloat($('egj-base').value);
+    var o=opts();
+    if(!(w>0))return showErr('소비전력(W)을 0보다 크게 입력하세요.');
+    if(!(q>=1))return showErr('사용 대수는 1 이상이어야 합니다.');
+    if(!(d>0&&d<=100))return showErr('가동률은 1~100% 사이로 입력하세요.');
+    if(!(h>0&&h<=24))return showErr('하루 사용시간은 0 초과 24 이하로 입력하세요.');
+    if(!(days>=1&&</div></article></main>
+<footer>© 2026 전기세 계산소 · <a href="https://calc.denis79.com/about.html">소개</a>
+<a href="https://calc.denis79.com/privacy.html">개인정보처리방침</a><a href="https://calc.denis79.com/contact.html">문의</a></footer></body></html>
