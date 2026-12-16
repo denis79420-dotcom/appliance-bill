@@ -1,0 +1,240 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>서큘레이터 전기요금 계산기 – 소비전력·하루 사용시간별 월 전기세 (DC·AC 모델, 한전 주택용 누진제 2026) | 전기세 계산소</title><meta name="description" content="서큘레이터의 소비전력(W)과 하루 사용시간만 넣으면 월 전기요금을 바로 계산합니다. 한전 주택용 누진제 구간, 기후환경요금, 연료비조정요금, 부가세, 전력산업기반기금까지 반영합니다. 우리 집 월 사용량을 입력하면 서큘레이터 때문에 늘어나는 실제 추가 요금도 알 수 있습">
+<link rel="canonical" href="https://calc.denis79.com/p/2026-12-16-1b860c.html"><style>body{margin:0;font-family:'Pretendard','Malgun Gothic',sans-serif;color:#222;background:#f7f8fb;line-height:1.75}
+header{background:#2d3a8c;color:#fff;padding:18px 20px}header a{color:#fff;text-decoration:none;font-weight:700;font-size:20px}
+header p{margin:4px 0 0;opacity:.85;font-size:14px}main{max-width:820px;margin:0 auto;padding:20px}
+article,.card{background:#fff;border-radius:12px;padding:22px;margin:14px 0;box-shadow:0 1px 3px #0001}
+.card h3{margin:0 0 6px}.card a{color:#2d3a8c;text-decoration:none}.meta{color:#888;font-size:13px}
+table{border-collapse:collapse;width:100%;margin:12px 0}th,td{border:1px solid #e3e5ee;padding:8px}th{background:#eef1ff}
+.disc{background:#fff7e6;border:1px solid #ffd591;padding:10px;border-radius:8px;font-size:14px}
+.prod{border:1px solid #e3e5ee;border-radius:10px;padding:12px;margin:10px 0;display:flex;gap:12px;align-items:center}
+.prod img{width:90px;height:90px;object-fit:cover;border-radius:8px}.btn{display:inline-block;background:#2d3a8c;color:#fff!important;padding:6px 14px;border-radius:6px;text-decoration:none}
+.tool{border:2px solid #2d3a8c;border-radius:12px;padding:16px;margin:14px 0;background:#fbfcff}
+input,select,button{font-size:16px;padding:8px;margin:4px 0;border-radius:6px;border:1px solid #ccd}button{background:#2d3a8c;color:#fff;border:0;cursor:pointer}
+footer{text-align:center;color:#999;font-size:13px;padding:30px}footer a{color:#999;margin:0 6px}</style></head><body>
+<header><a href="https://calc.denis79.com/">전기세 계산소</a><p>가전 모델별 전기요금을 1분 만에 계산해 보세요</p></header>
+<main><article><h1>서큘레이터 전기요금 계산기 – 소비전력·하루 사용시간별 월 전기세 (DC·AC 모델, 한전 주택용 누진제 2026)</h1><p class=meta>2026-12-16</p><div class="tool"><style>
+.cf-wrap{max-width:640px;margin:0 auto;padding:16px;border:1px solid #dfe5ec;border-radius:14px;background:#fff;font-family:-apple-system,BlinkMacSystemFont,"Noto Sans KR","Malgun Gothic",sans-serif;color:#222;box-sizing:border-box}
+.cf-wrap *{box-sizing:border-box}
+.cf-wrap h3{margin:0 0 4px;font-size:20px}
+.cf-sub{margin:0 0 14px;font-size:13px;color:#666}
+.cf-row{margin-bottom:12px}
+.cf-row label{display:block;font-size:14px;font-weight:600;margin-bottom:5px}
+.cf-row input,.cf-row select{width:100%;padding:12px;font-size:16px;border:1px solid #c5cdd8;border-radius:8px;background:#fff}
+.cf-row input:focus,.cf-row select:focus{outline:2px solid #3b82f6;border-color:#3b82f6}
+.cf-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cf-hint{font-size:12px;color:#777;margin-top:4px}
+.cf-btns{display:flex;gap:8px;margin-top:6px}
+.cf-btn{flex:1;padding:14px;font-size:16px;font-weight:700;border:0;border-radius:8px;cursor:pointer}
+.cf-go{background:#2563eb;color:#fff}
+.cf-reset{background:#eef1f5;color:#333;flex:0 0 90px}
+.cf-res{margin-top:16px;display:none}
+.cf-main{background:#eff6ff;border:1px solid #bfdbfe;border-radius:12px;padding:16px;text-align:center}
+.cf-main .cf-big{font-size:30px;font-weight:800;color:#1d4ed8;margin:4px 0}
+.cf-main small{color:#555;font-size:13px}
+.cf-list{margin:12px 0 0;padding:0;list-style:none}
+.cf-list li{display:flex;justify-content:space-between;gap:8px;padding:8px 2px;border-bottom:1px solid #eef1f5;font-size:14px}
+.cf-list li span:last-child{font-weight:700;text-align:right}
+.cf-tbl{width:100%;border-collapse:collapse;margin-top:14px;font-size:13px}
+.cf-tbl th,.cf-tbl td{border:1px solid #e3e8ee;padding:8px 4px;text-align:center}
+.cf-tbl th{background:#f5f7fa}
+.cf-note{margin-top:12px;font-size:12px;color:#777;line-height:1.6}
+.cf-err{color:#c62828;font-size:14px;margin-top:10px;display:none}
+@media(max-width:420px){.cf-main .cf-big{font-size:26px}}
+</style>
+<div class="cf-wrap">
+  <h3>서큘레이터 전기요금 계산기</h3>
+  <p class="cf-sub">한전 주택용 저압 누진제 기준 · 부가세·기금 포함 · 복지할인 제외</p>
+
+  <div class="cf-row">
+    <label for="cf-preset">서큘레이터 종류 (예시값)</label>
+    <select id="cf-preset">
+      <option value="">직접 입력</option>
+      <option value="10">소형 DC 모터 (약 10W)</option>
+      <option value="20">DC 모터 일반형 (약 20W)</option>
+      <option value="30" selected>DC 모터 대형·AC 소형 (약 30W)</option>
+      <option value="40">AC 모터 일반형 (약 40W)</option>
+      <option value="55">AC 모터 대형·고출력 (약 55W)</option>
+    </select>
+    <div class="cf-hint">제품 라벨·스펙표의 '소비전력'이 가장 정확합니다. 예시값은 일반적인 범위입니다.</div>
+  </div>
+
+  <div class="cf-grid">
+    <div class="cf-row">
+      <label for="cf-w">소비전력 (W)</label>
+      <input id="cf-w" type="number" inputmode="decimal" min="0" step="any" value="30">
+    </div>
+    <div class="cf-row">
+      <label for="cf-n">대수</label>
+      <input id="cf-n" type="number" inputmode="numeric" min="1" step="1" value="1">
+    </div>
+  </div>
+
+  <div class="cf-grid">
+    <div class="cf-row">
+      <label for="cf-h">하루 사용시간</label>
+      <input id="cf-h" type="number" inputmode="decimal" min="0" max="24" step="any" value="8">
+    </div>
+    <div class="cf-row">
+      <label for="cf-d">한 달 사용일수</label>
+      <input id="cf-d" type="number" inputmode="numeric" min="1" max="31" step="1" value="30">
+    </div>
+  </div>
+
+  <div class="cf-grid">
+    <div class="cf-row">
+      <label for="cf-lv">풍량 단계 (평균 소비전력)</label>
+      <select id="cf-lv">
+        <option value="1" selected>최대 풍량 (100%)</option>
+        <option value="0.7">중간 풍량 (약 70%)</option>
+        <option value="0.45">약풍 (약 45%)</option>
+      </select>
+    </div>
+    <div class="cf-row">
+      <label for="cf-sb">대기전력 (W)</label>
+      <input id="cf-sb" type="number" inputmode="decimal" min="0" step="any" value="0">
+    </div>
+  </div>
+  <div class="cf-hint" style="margin:-6px 0 12px">풍량 단계는 대략적인 보정입니다. 모델마다 다르니 정확히 알면 소비전력에 직접 입력하세요.</div>
+
+  <div class="cf-grid">
+    <div class="cf-row">
+      <label for="cf-m">사용하는 달</label>
+      <select id="cf-m">
+        <option value="summer" selected>7~8월 (하계 완화)</option>
+        <option value="other">1~6월, 9~11월</option>
+        <option value="winter">12월, 1~2월</option>
+      </select>
+    </div>
+    <div class="cf-row">
+      <label for="cf-base">서큘레이터 제외 월 사용량 (kWh)</label>
+      <input id="cf-base" type="number" inputmode="decimal" min="0" step="any" value="250">
+    </div>
+  </div>
+  <div class="cf-hint" style="margin:-6px 0 12px">고지서의 '사용량(kWh)'에서 서큘레이터분을 뺀 값. 모르면 0을 넣으면 1구간 기준으로 계산됩니다.</div>
+
+  <div class="cf-btns">
+    <button type="button" class="cf-btn cf-go" id="cf-go">계산하기</button>
+    <button type="button" class="cf-btn cf-reset" id="cf-reset">초기화</button>
+  </div>
+  <div class="cf-err" id="cf-err"></div>
+
+  <div class="cf-res" id="cf-res">
+    <div class="cf-main">
+      <small>서큘레이터로 늘어나는 한 달 전기요금</small>
+      <div class="cf-big" id="cf-extra">0원</div>
+      <small id="cf-kwhline"></small>
+    </div>
+    <ul class="cf-list">
+      <li><span>월 소비전력량</span><span id="cf-kwh"></span></li>
+      <li><span>하루 전기요금 (추가분 ÷ 사용일수)</span><span id="cf-day"></span></li>
+      <li><span>1시간 사용 시 (추가분 기준)</span><span id="cf-hr"></span></li>
+      <li><span>서큘레이터 포함 총 사용량</span><span id="cf-tot"></span></li>
+      <li><span>서큘레이터 없을 때 예상 청구액</span><span id="cf-b0"></span></li>
+      <li><span>서큘레이터 포함 예상 청구액</span><span id="cf-b1"></span></li>
+      <li><span>적용 구간</span><span id="cf-tier"></span></li>
+      <li><span>평균 단가 (추가분 ÷ kWh)</span><span id="cf-avg"></span></li>
+    </ul>
+    <table class="cf-tbl" id="cf-tbl">
+      <thead><tr><th>하루 사용시간</th><th>월 사용량</th><th>월 추가 요금</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <p class="cf-note">※ 계산식: (기본요금 + 구간별 전력량요금 + 기후환경요금 9원/kWh + 연료비조정요금 5원/kWh) × 1.1(부가세) + 전력산업기반기금 2.7%, 10원 미만 절사. 하계(7~8월)는 1구간 300kWh, 2구간 450kWh까지 완화됩니다. 연료비조정단가·요금표는 바뀔 수 있으니 한전 공지를 확인하세요. 실제 청구액은 검침일, 복지할인, TV수신료, 공동설비 요금 등에 따라 다를 수 있습니다.</p>
+</div>
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  function fl(x){return Math.floor(x+1e-6)}
+  function bill(k,mode){
+    if(k<=0)return 0;
+    var l1=200,l2=400;
+    if(mode==="summer"){l1=300;l2=450}
+    var base,e;
+    if(k<=l1){base=910;e=k*120}
+    else if(k<=l2){base=1600;e=l1*120+(k-l1)*214.6}
+    else{base=7300;e=l1*120+(l2-l1)*214.6+(k-l2)*307.3}
+    if((mode==="summer"||mode==="winter")&&k>1000){
+      e=l1*120+(l2-l1)*214.6+(1000-l2)*307.3+(k-1000)*736.2;
+    }
+    e=fl(e);
+    var sub=base+e+fl(k*9)+fl(k*5);
+    if(sub<1000)sub=1000;
+    var vat=Math.round(sub*0.1);
+    var fund=fl(sub*0.027/10)*10;
+    return fl((sub+vat+fund)/10)*10;
+  }
+  function tier(k,mode){
+    var l1=200,l2=400;
+    if(mode==="summer"){l1=300;l2=450}
+    var t=k<=l1?"1구간":(k<=l2?"2구간":"3구간");
+    if((mode==="summer"||mode==="winter")&&k>1000)t="3구간+1,000kWh 초과";
+    return t;
+  }
+  function won(n){return Math.round(n).toLocaleString("ko-KR")+"원"}
+  function num(id){var v=parseFloat($(id).value);return isNaN(v)?NaN:v}
+  function kwhOf(w,n,lv,sb,h,d){
+    var run=w*lv*h*d;
+    var idle=sb*Math.max(0,24-h)*d;
+    return (run+idle)/1000*n;
+  }
+  $("cf-preset").addEventListener("change",function(){
+    if(this.value)$("cf-w").value=this.value;
+  });
+  $("cf-w").addEventListener("input",function(){$("cf-preset").value=""});
+  function calc(){
+    var err=$("cf-err");err.style.display="none";
+    var w=num("cf-w"),n=num("cf-n"),h=num("cf-h"),d=num("cf-d"),sb=num("cf-sb"),base=num("cf-base");
+    var lv=parseFloat($("cf-lv").value),mode=$("cf-m").value;
+    if(isNaN(sb))sb=0;if(isNaN(base))base=0;
+    var msg="";
+    if(isNaN(w)||w<=0)msg="소비전력(W)을 0보다 크게 입력하세요.";
+    else if(isNaN(n)||n<1)msg="대수는 1 이상이어야 합니다.";
+    else if(isNaN(h)||h<0||h>24)msg="하루 사용시간은 0~24 사이로 입력하세요.";
+    else if(isNaN(d)||d<1||d>31)msg="한 달 사용일수는 1~31 사이로 입력하세요.";
+    else if(sb<0||base<0)msg="음수는 입력할 수 없습니다.";
+    if(msg){err.textContent=msg;err.style.display="block";$("cf-res").style.display="none";return}
+    n=Math.floor(n);
+    var kwh=kwhOf(w,n,lv,sb,h,d);
+    var b0=bill(base,mode),b1=bill(base+kwh,mode);
+    var extra=b1-b0;
+    var hrs=h*d*n;
+    $("cf-extra").textContent=won(extra);
+    $("cf-kwhline").textContent="월 "+kwh.toFixed(1)+"kWh 사용 · 단순 평균 단가 기준이 아닌 누진 반영값";
+    $("cf-kwh").textContent=kwh.toFixed(2)+" kWh";
+    $("cf-day").textContent=won(extra/d);
+    $("cf-hr").textContent=hrs>0?won(extra/hrs):"-";
+    $("cf-tot").textContent=(base+kwh).toFixed(1)+" kWh";
+    $("cf-b0").textContent=won(b0);
+    $("cf-b1").textContent=won(b1);
+    $("cf-tier").textContent=tier(base,mode)+" → "+tier(base+kwh,mode);
+    $("cf-avg").textContent=kwh>0?(extra/kwh).toFixed(1)+"원/kWh":"-";
+    var tb=$("cf-tbl").getElementsByTagName("tbody")[0];tb.innerHTML="";
+    var hs=[2,4,8,12,24];
+    for(var i=0;i<hs.length;i++){
+      var kk=kwhOf(w,n,lv,sb,hs[i],d);
+      var ex=bill(base+kk,mode)-b0;
+      var tr=document.createElement("tr");
+      tr.innerHTML="<td>"+hs[i]+"시간</td><td>"+kk.toFixed(1)+" kWh</td><td>"+won(ex)+"</td>";
+      tb.appendChild(tr);
+    }
+    $("cf-res").style.display="block";
+  }
+  $("cf-go").addEventListener("click",calc);
+  $("cf-reset").addEventListener("click",function(){
+    $("cf-preset").value="30";$("cf-w").value=30;$("cf-n").value=1;$("cf-h").value=8;$("cf-d").value=30;
+    $("cf-lv").value="1";$("cf-sb").value=0;$("cf-m").value="summer";$("cf-base").value=250;
+    $("cf-res").style.display="none";$("cf-err").style.display="none";
+  });
+  var ins=document.querySelectorAll(".cf-wrap input");
+  for(var i=0;i<ins.length;i++){ins[i].addEventListener("keydown",function(e){if(e.key==="Enter")calc()})}
+})();
+</script></div><h2>서큘레이터 전기요금 계산기 사용법</h2>
+<p>서큘레이터는 에어컨이나 제습기와 달리 소비전력이 작아서 "켜 놓아도 전기세가 거의 안 나온다"고들 합니다. 하지만 하루 종일 켜거나 여러 대를 쓰면 한 달 사용량이 꽤 쌓입니다. 이 계산기로 우리 집 조건에서 실제로 얼마가 늘어나는지 확인해 보세요.</p>
+<ul>
+<li><b>소비전력(W)</b>: 제품 뒷면 라벨이나 스펙표의 값을 입력합니다. 모르면 위쪽 '서큘레이터 종류'에서 예시값(DC 약 10~30W, AC 약 40~55W)을 고르세요.</li>
+<li</article></main>
+<footer>© 2026 전기세 계산소 · <a href="https://calc.denis79.com/about.html">소개</a>
+<a href="https://calc.denis79.com/privacy.html">개인정보처리방침</a><a href="https://calc.denis79.com/contact.html">문의</a></footer></body></html>
