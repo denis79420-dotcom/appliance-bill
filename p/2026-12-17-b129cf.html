@@ -1,0 +1,183 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>냉장고 전기요금 계산기 – 월 소비전력량(kWh)·용량별 한 달 전기세 (한전 주택용 누진제 2026) | 전기세 계산소</title><meta name="description" content="냉장고 라벨의 월 소비전력량(kWh)이나 정격 소비전력(W)을 넣으면 한 달·1년 전기요금을 계산합니다. 한전 주택용 누진제(저압·고압, 하계·동계 구간)와 기후환경요금, 연료비조정요금, 부가세, 전력산업기반기금을 반영합니다. 다른 가전 사용량을 함께 넣으면 냉장고 때">
+<link rel="canonical" href="https://calc.denis79.com/p/2026-12-17-b129cf.html"><style>body{margin:0;font-family:'Pretendard','Malgun Gothic',sans-serif;color:#222;background:#f7f8fb;line-height:1.75}
+header{background:#2d3a8c;color:#fff;padding:18px 20px}header a{color:#fff;text-decoration:none;font-weight:700;font-size:20px}
+header p{margin:4px 0 0;opacity:.85;font-size:14px}main{max-width:820px;margin:0 auto;padding:20px}
+article,.card{background:#fff;border-radius:12px;padding:22px;margin:14px 0;box-shadow:0 1px 3px #0001}
+.card h3{margin:0 0 6px}.card a{color:#2d3a8c;text-decoration:none}.meta{color:#888;font-size:13px}
+table{border-collapse:collapse;width:100%;margin:12px 0}th,td{border:1px solid #e3e5ee;padding:8px}th{background:#eef1ff}
+.disc{background:#fff7e6;border:1px solid #ffd591;padding:10px;border-radius:8px;font-size:14px}
+.prod{border:1px solid #e3e5ee;border-radius:10px;padding:12px;margin:10px 0;display:flex;gap:12px;align-items:center}
+.prod img{width:90px;height:90px;object-fit:cover;border-radius:8px}.btn{display:inline-block;background:#2d3a8c;color:#fff!important;padding:6px 14px;border-radius:6px;text-decoration:none}
+.tool{border:2px solid #2d3a8c;border-radius:12px;padding:16px;margin:14px 0;background:#fbfcff}
+input,select,button{font-size:16px;padding:8px;margin:4px 0;border-radius:6px;border:1px solid #ccd}button{background:#2d3a8c;color:#fff;border:0;cursor:pointer}
+footer{text-align:center;color:#999;font-size:13px;padding:30px}footer a{color:#999;margin:0 6px}</style></head><body>
+<header><a href="https://calc.denis79.com/">전기세 계산소</a><p>가전 모델별 전기요금을 1분 만에 계산해 보세요</p></header>
+<main><article><h1>냉장고 전기요금 계산기 – 월 소비전력량(kWh)·용량별 한 달 전기세 (한전 주택용 누진제 2026)</h1><p class=meta>2026-12-17</p><div class="tool"><style>
+.frc{max-width:640px;margin:0 auto;font-family:-apple-system,BlinkMacSystemFont,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;color:#222;line-height:1.5}
+.frc *{box-sizing:border-box}
+.frc .card{background:#fff;border:1px solid #dfe5ec;border-radius:14px;padding:16px;margin-bottom:14px}
+.frc h3{margin:0 0 10px;font-size:17px}
+.frc label{display:block;font-size:14px;font-weight:600;margin:12px 0 4px}
+.frc .hint{font-size:12px;color:#667;font-weight:400;margin-top:3px}
+.frc input,.frc select{width:100%;padding:12px;font-size:16px;border:1px solid #c5ced8;border-radius:10px;background:#fff}
+.frc .row{display:flex;gap:10px}
+.frc .row>div{flex:1}
+.frc .btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.frc .chip{flex:1 1 auto;min-width:46%;padding:9px 8px;font-size:13px;border:1px solid #b9c7d8;background:#f3f7fb;border-radius:20px;cursor:pointer}
+.frc .go{width:100%;margin-top:16px;padding:14px;font-size:17px;font-weight:700;color:#fff;background:#1f6feb;border:0;border-radius:10px;cursor:pointer}
+.frc .reset{width:100%;margin-top:8px;padding:11px;font-size:14px;background:#eef1f5;color:#333;border:0;border-radius:10px;cursor:pointer}
+.frc .big{font-size:30px;font-weight:800;color:#1f6feb;margin:2px 0}
+.frc table{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}
+.frc td{padding:7px 4px;border-bottom:1px solid #eef1f5}
+.frc td:last-child{text-align:right;font-weight:600}
+.frc .note{font-size:12px;color:#667;margin-top:10px}
+.frc .warn{background:#fff7e6;border:1px solid #ffd591;border-radius:8px;padding:8px 10px;font-size:13px;margin-top:8px}
+.frc details{margin-top:12px}
+.frc summary{font-size:14px;font-weight:600;cursor:pointer}
+.frc .hide{display:none}
+</style>
+<div class="frc" id="frc">
+ <div class="card">
+  <h3>🧊 냉장고 전기요금 계산기</h3>
+  <label for="frc_mode">계산 방식</label>
+  <select id="frc_mode">
+   <option value="label">월 소비전력량(kWh) 직접 입력 – 정확 (에너지소비효율 라벨)</option>
+   <option value="watt">정격 소비전력(W) × 가동률 – 대략 추정</option>
+  </select>
+
+  <div id="frc_labelbox">
+   <label for="frc_kwh">냉장고 월 소비전력량 (kWh/월)</label>
+   <input id="frc_kwh" type="number" inputmode="decimal" min="0" step="0.1" value="35" placeholder="예: 35">
+   <div class="hint">제품 앞면 에너지소비효율 라벨이나 제조사 사양표의 '월간 소비전력량'을 입력하세요. 아래 예시 버튼은 참고용 값입니다.</div>
+   <div class="btns">
+    <button type="button" class="chip" data-k="20">소형 (예시 20kWh)</button>
+    <button type="button" class="chip" data-k="35">일반형 (예시 35kWh)</button>
+    <button type="button" class="chip" data-k="50">대형·양문형 (예시 50kWh)</button>
+    <button type="button" class="chip" data-k="25">김치냉장고 (예시 25kWh)</button>
+   </div>
+  </div>
+
+  <div id="frc_wattbox" class="hide">
+   <div class="row">
+    <div>
+     <label for="frc_w">정격 소비전력 (W)</label>
+     <input id="frc_w" type="number" inputmode="decimal" min="0" value="150">
+    </div>
+    <div>
+     <label for="frc_duty">컴프레서 가동률 (%)</label>
+     <input id="frc_duty" type="number" inputmode="decimal" min="0" max="100" value="40">
+    </div>
+   </div>
+   <div class="hint">냉장고는 24시간 켜져 있지만 컴프레서가 계속 돌지는 않습니다. 가동률은 가정값이라 오차가 큽니다. 가능하면 월 소비전력량(라벨) 방식을 쓰세요.</div>
+  </div>
+
+  <div class="row">
+   <div>
+    <label for="frc_cnt">냉장고 대수</label>
+    <input id="frc_cnt" type="number" inputmode="numeric" min="1" step="1" value="1">
+   </div>
+   <div>
+    <label for="frc_adj">실사용 보정 (%)</label>
+    <input id="frc_adj" type="number" inputmode="decimal" min="0" value="100">
+   </div>
+  </div>
+  <div class="hint">보정: 라벨 값은 표준 조건 기준입니다. 문을 자주 열거나 주변이 덥거나 식재료가 가득 차 있으면 110~120%로, 사용이 적으면 90%로 조정해 보세요(사용자 가정값).</div>
+
+  <label for="frc_other">냉장고 제외, 우리 집 한 달 전기 사용량 (kWh)</label>
+  <input id="frc_other" type="number" inputmode="decimal" min="0" value="250">
+  <div class="hint">누진제 때문에 다른 사용량이 많을수록 냉장고 때문에 늘어나는 요금도 커집니다. 고지서의 사용량에서 냉장고 몫을 빼고 넣어 주세요. 모르면 0을 넣으면 냉장고만 쓴 경우를 계산합니다.</div>
+
+  <div class="row">
+   <div>
+    <label for="frc_season">적용 시기</label>
+    <select id="frc_season">
+     <option value="normal">기타 계절 (1~6월, 9~11월)</option>
+     <option value="summer">하계 (7~8월)</option>
+     <option value="winter">동계 (12~2월)</option>
+    </select>
+   </div>
+   <div>
+    <label for="frc_supply">공급 방식</label>
+    <select id="frc_supply">
+     <option value="low">주택용 저압 (단독·다세대 등)</option>
+     <option value="high">주택용 고압 (아파트 등)</option>
+    </select>
+   </div>
+  </div>
+
+  <details>
+   <summary>⚙ 단가 직접 수정 (분기별 변경 시)</summary>
+   <div class="row">
+    <div>
+     <label for="frc_cr">기후환경요금 (원/kWh)</label>
+     <input id="frc_cr" type="number" step="0.1" value="9.0">
+    </div>
+    <div>
+     <label for="frc_fa">연료비조정단가 (원/kWh)</label>
+     <input id="frc_fa" type="number" step="0.1" value="5">
+    </div>
+   </div>
+   <div class="hint">기본값은 2026년 4분기(10~12월) 기준입니다. 분기가 바뀌어 단가가 달라지면 한전 공지 값으로 고쳐 주세요.</div>
+  </details>
+
+  <details>
+   <summary>🔄 새 냉장고로 바꾸면 얼마나 아낄까? (선택)</summary>
+   <label for="frc_new">교체 후보 제품의 월 소비전력량 (kWh/월)</label>
+   <input id="frc_new" type="number" inputmode="decimal" min="0" step="0.1" placeholder="예: 25">
+   <div class="hint">입력하면 현재 냉장고와의 연간 전기요금 차이를 함께 보여 줍니다. 대수와 보정값은 같게 적용합니다.</div>
+  </details>
+
+  <button type="button" class="go" id="frc_go">전기요금 계산하기</button>
+  <button type="button" class="reset" id="frc_reset">초기화</button>
+ </div>
+
+ <div class="card" id="frc_out" style="display:none">
+  <h3>계산 결과</h3>
+  <div>냉장고로 인해 늘어나는 월 전기요금</div>
+  <div class="big" id="frc_r_main">-</div>
+  <div id="frc_r_sub" class="hint"></div>
+  <table id="frc_tbl"></table>
+  <div id="frc_tier"></div>
+  <div id="frc_cmp"></div>
+  <div class="note">※ 2026년 4분기(10~12월) 한전 주택용 요금표 기준 예상 금액이며, 복지·필수사용량 할인, 검침 기간 차이, 슈퍼유저(고압) 등은 반영하지 않았습니다. 실제 청구액은 고지서를 확인하세요.</div>
+ </div>
+</div>
+<script>
+(function(){
+ var $=function(id){return document.getElementById(id);};
+ function num(id){var v=parseFloat($(id).value);return (isNaN(v)||v<0)?0:v;}
+ function fmt(n){return Math.round(n).toLocaleString('ko-KR');}
+ function fmt1(n){return (Math.round(n*10)/10).toLocaleString('ko-KR');}
+ var RATE={
+  low:{base:[910,1600,7300],r:[120.0,214.6,307.3]},
+  high:{base:[730,1260,6060],r:[105.0,174.0,242.3]}
+ };
+ var SUPER=736.2;
+ function limits(season){return season==='summer'?[300,450]:[200,400];}
+ function tierOf(kwh,season){var l=limits(season);return kwh<=l[0]?0:(kwh<=l[1]?1:2);}
+ function bill(kwh,season,supply,cr,fa){
+  var R=RATE[supply],l=limits(season),t=tierOf(kwh,season),e=0;
+  var useSuper=(supply==='low'&&season!=='normal'&&kwh>1000);
+  var top=useSuper?1000:kwh;
+  var a=Math.min(top,l[0]);
+  var b=Math.max(0,Math.min(top,l[1])-l[0]);
+  var c=Math.max(0,top-l[1]);
+  e=a*R.r[0]+b*R.r[1]+c*R.r[2];
+  if(useSuper){e+=(kwh-1000)*SUPER;}
+  e=Math.floor(e);
+  var base=R.base[t];
+  var climate=Math.trunc(kwh*cr),fuel=Math.trunc(kwh*fa);
+  var sub=base+e+climate+fuel;
+  var vat=Math.round(sub*0.1);
+  var fund=Math.floor(sub*0.027/10)*10;
+  var total=Math.floor((sub+vat+fund)/10)*10;
+  return {base:base,energy:e,climate:climate,fuel:fuel,sub:sub,vat:vat,fund:fund,total:total,tier:t};
+ }
+ function fridgeKwh(){
+  var cnt=Math.max(1,Math.round(num('frc_cnt'))||1);
+  var adj=($('frc_adj').value===''?100:num('frc_adj'))/100;
+  var base;</div></article></main>
+<footer>© 2026 전기세 계산소 · <a href="https://calc.denis79.com/about.html">소개</a>
+<a href="https://calc.denis79.com/privacy.html">개인정보처리방침</a><a href="https://calc.denis79.com/contact.html">문의</a></footer></body></html>
