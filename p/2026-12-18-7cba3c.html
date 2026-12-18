@@ -1,0 +1,210 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>인버터 에어컨 전기세 계산기 – 정격 소비전력·가동률·하루 사용시간별 월 전기요금 (한전 주택용 누진제 2026) | 전기세 계산소</title><meta name="description" content="인버터 에어컨의 정격 소비전력, 평균 가동률, 하루 사용시간만 넣으면 월 전기세가 나옵니다. 한전 주택용 누진제(저압·고압, 7~8월 하계 구간 완화)와 기후환경요금, 연료비조정요금, 부가세, 기반기금까지 반영합니다. 에어컨 때문에 늘어난 추가 요금과 사용시간별 비교표">
+<link rel="canonical" href="https://calc.denis79.com/p/2026-12-18-7cba3c.html"><style>body{margin:0;font-family:'Pretendard','Malgun Gothic',sans-serif;color:#222;background:#f7f8fb;line-height:1.75}
+header{background:#2d3a8c;color:#fff;padding:18px 20px}header a{color:#fff;text-decoration:none;font-weight:700;font-size:20px}
+header p{margin:4px 0 0;opacity:.85;font-size:14px}main{max-width:820px;margin:0 auto;padding:20px}
+article,.card{background:#fff;border-radius:12px;padding:22px;margin:14px 0;box-shadow:0 1px 3px #0001}
+.card h3{margin:0 0 6px}.card a{color:#2d3a8c;text-decoration:none}.meta{color:#888;font-size:13px}
+table{border-collapse:collapse;width:100%;margin:12px 0}th,td{border:1px solid #e3e5ee;padding:8px}th{background:#eef1ff}
+.disc{background:#fff7e6;border:1px solid #ffd591;padding:10px;border-radius:8px;font-size:14px}
+.prod{border:1px solid #e3e5ee;border-radius:10px;padding:12px;margin:10px 0;display:flex;gap:12px;align-items:center}
+.prod img{width:90px;height:90px;object-fit:cover;border-radius:8px}.btn{display:inline-block;background:#2d3a8c;color:#fff!important;padding:6px 14px;border-radius:6px;text-decoration:none}
+.tool{border:2px solid #2d3a8c;border-radius:12px;padding:16px;margin:14px 0;background:#fbfcff}
+input,select,button{font-size:16px;padding:8px;margin:4px 0;border-radius:6px;border:1px solid #ccd}button{background:#2d3a8c;color:#fff;border:0;cursor:pointer}
+footer{text-align:center;color:#999;font-size:13px;padding:30px}footer a{color:#999;margin:0 6px}</style></head><body>
+<header><a href="https://calc.denis79.com/">전기세 계산소</a><p>가전 모델별 전기요금을 1분 만에 계산해 보세요</p></header>
+<main><article><h1>인버터 에어컨 전기세 계산기 – 정격 소비전력·가동률·하루 사용시간별 월 전기요금 (한전 주택용 누진제 2026)</h1><p class=meta>2026-12-18</p><div class="tool"><style>
+.iac-wrap{font-family:-apple-system,BlinkMacSystemFont,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;max-width:640px;margin:0 auto;padding:16px;border:1px solid #dbe3ee;border-radius:14px;background:#fff;color:#1f2937;box-sizing:border-box}
+.iac-wrap *{box-sizing:border-box}
+.iac-wrap h3{margin:0 0 4px;font-size:20px}
+.iac-sub{margin:0 0 14px;font-size:13px;color:#6b7280;line-height:1.5}
+.iac-row{margin-bottom:12px}
+.iac-row label{display:block;font-size:14px;font-weight:600;margin-bottom:5px}
+.iac-row input,.iac-row select{width:100%;padding:12px;font-size:16px;border:1px solid #c7d0dd;border-radius:10px;background:#fff}
+.iac-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.iac-hint{font-size:12px;color:#6b7280;margin-top:4px;line-height:1.4}
+.iac-btn{width:100%;padding:14px;font-size:17px;font-weight:700;color:#fff;background:#2563eb;border:0;border-radius:10px;cursor:pointer;margin-top:4px}
+.iac-btn:active{background:#1d4ed8}
+.iac-reset{width:100%;padding:10px;font-size:14px;color:#374151;background:#eef2f7;border:0;border-radius:10px;cursor:pointer;margin-top:8px}
+.iac-adv{margin:6px 0 10px;font-size:13px}
+.iac-adv summary{cursor:pointer;color:#2563eb;font-weight:600}
+.iac-res{margin-top:16px;display:none}
+.iac-big{background:#eff6ff;border:1px solid #bfdbfe;border-radius:12px;padding:14px;text-align:center}
+.iac-big .t{font-size:13px;color:#475569}
+.iac-big .v{font-size:30px;font-weight:800;color:#1d4ed8;margin:4px 0}
+.iac-big .s{font-size:13px;color:#475569}
+.iac-tbl{width:100%;border-collapse:collapse;margin-top:12px;font-size:14px}
+.iac-tbl th,.iac-tbl td{padding:8px 6px;border-bottom:1px solid #e5e7eb;text-align:right}
+.iac-tbl th:first-child,.iac-tbl td:first-child{text-align:left}
+.iac-tbl th{background:#f8fafc;font-size:13px}
+.iac-tbl tr.hl td{background:#fff7ed;font-weight:700}
+.iac-note{font-size:12px;color:#6b7280;margin-top:10px;line-height:1.5}
+.iac-warn{margin-top:10px;padding:10px;border-radius:8px;background:#fef2f2;color:#991b1b;font-size:13px;display:none;line-height:1.5}
+.iac-err{color:#b91c1c;font-size:14px;margin-top:8px;display:none}
+</style>
+<div class="iac-wrap">
+  <h3>인버터 에어컨 전기세 계산기</h3>
+  <p class="iac-sub">정격 소비전력과 평균 가동률로 월 사용량(kWh)을 구하고, 한전 주택용 누진제를 적용해 에어컨 때문에 늘어나는 전기요금을 계산합니다.</p>
+
+  <div class="iac-row">
+    <label for="iac-type">에어컨 종류 (예시값 불러오기)</label>
+    <select id="iac-type">
+      <option value="">직접 입력</option>
+      <option value="700">벽걸이 6평형 (약 700W)</option>
+      <option value="900">벽걸이 9~10평형 (약 900W)</option>
+      <option value="1200">벽걸이 13평형 (약 1,200W)</option>
+      <option value="1500">스탠드 15평형 (약 1,500W)</option>
+      <option value="1800">스탠드 18평형 (약 1,800W)</option>
+      <option value="2200">스탠드 23평형 (약 2,200W)</option>
+    </select>
+    <div class="iac-hint">예시일 뿐입니다. 본체 에너지소비효율 라벨의 '냉방 소비전력'을 직접 입력하는 것이 가장 정확합니다.</div>
+  </div>
+
+  <div class="iac-grid">
+    <div class="iac-row">
+      <label for="iac-w">정격 소비전력 (W)</label>
+      <input id="iac-w" type="number" inputmode="decimal" min="0" placeholder="예: 1200" value="1200">
+    </div>
+    <div class="iac-row">
+      <label for="iac-rate">평균 가동률 (%)</label>
+      <select id="iac-rate">
+        <option value="40">40% (짧게 켬·단열 좋음)</option>
+        <option value="50">50%</option>
+        <option value="60" selected>60% (일반적)</option>
+        <option value="70">70%</option>
+        <option value="80">80% (무더위·긴 운전)</option>
+        <option value="100">100% (정속형 수준)</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="iac-grid">
+    <div class="iac-row">
+      <label for="iac-h">하루 사용시간 (시간)</label>
+      <input id="iac-h" type="number" inputmode="decimal" min="0" max="24" step="0.5" value="8">
+    </div>
+    <div class="iac-row">
+      <label for="iac-d">한 달 사용일수 (일)</label>
+      <input id="iac-d" type="number" inputmode="numeric" min="0" max="31" value="30">
+    </div>
+  </div>
+
+  <div class="iac-row">
+    <label for="iac-base">에어컨 제외 월 사용량 (kWh)</label>
+    <input id="iac-base" type="number" inputmode="decimal" min="0" placeholder="예: 200" value="200">
+    <div class="iac-hint">고지서의 '사용량'에서 에어컨 사용분을 뺀 값입니다. 잘 모르면 전월 고지서 사용량을 넣으세요.</div>
+  </div>
+
+  <div class="iac-grid">
+    <div class="iac-row">
+      <label for="iac-season">적용 시기</label>
+      <select id="iac-season">
+        <option value="summer" selected>7~8월 (하계)</option>
+        <option value="winter">12~2월 (동계)</option>
+        <option value="other">그 외 (3~6월, 9~11월)</option>
+      </select>
+    </div>
+    <div class="iac-row">
+      <label for="iac-volt">계약 종류</label>
+      <select id="iac-volt">
+        <option value="low" selected>주택용 저압 (단독·다가구 등)</option>
+        <option value="high">주택용 고압 (대단지 아파트 등)</option>
+      </select>
+    </div>
+  </div>
+
+  <details class="iac-adv">
+    <summary>고급 설정 (기후환경·연료비조정 단가)</summary>
+    <div class="iac-grid" style="margin-top:8px">
+      <div class="iac-row">
+        <label for="iac-clim">기후환경요금 (원/kWh)</label>
+        <input id="iac-clim" type="number" step="0.1" value="9">
+      </div>
+      <div class="iac-row">
+        <label for="iac-fuel">연료비조정요금 (원/kWh)</label>
+        <input id="iac-fuel" type="number" step="0.1" value="5">
+      </div>
+    </div>
+    <div class="iac-hint">분기마다 달라질 수 있으니 고지서의 단가와 다르면 직접 수정하세요.</div>
+  </details>
+
+  <button class="iac-btn" id="iac-go" type="button">전기세 계산하기</button>
+  <button class="iac-reset" id="iac-rs" type="button">초기화</button>
+  <div class="iac-err" id="iac-err"></div>
+
+  <div class="iac-res" id="iac-res">
+    <div class="iac-big">
+      <div class="t">에어컨 때문에 늘어나는 한 달 전기요금</div>
+      <div class="v" id="iac-add">0원</div>
+      <div class="s" id="iac-sum"></div>
+    </div>
+    <table class="iac-tbl">
+      <tr><th>항목</th><th>에어컨 제외</th><th>에어컨 포함</th></tr>
+      <tr><td>월 사용량</td><td id="iac-k0"></td><td id="iac-k1"></td></tr>
+      <tr><td>적용 최고 구간</td><td id="iac-s0"></td><td id="iac-s1"></td></tr>
+      <tr><td>기본요금</td><td id="iac-b0"></td><td id="iac-b1"></td></tr>
+      <tr><td>전력량요금</td><td id="iac-e0"></td><td id="iac-e1"></td></tr>
+      <tr><td>기후환경·연료비조정</td><td id="iac-c0"></td><td id="iac-c1"></td></tr>
+      <tr><td>부가세·기반기금</td><td id="iac-t0"></td><td id="iac-t1"></td></tr>
+      <tr class="hl"><td>청구 예상액</td><td id="iac-p0"></td><td id="iac-p1"></td></tr>
+    </table>
+    <div class="iac-warn" id="iac-warn"></div>
+    <table class="iac-tbl" id="iac-cmp"></table>
+    <div class="iac-note">※ 1시간 추가 요금은 해당 사용량 구간의 평균 단가이며, 누진 구간이 올라가면 커집니다. 복지·필수사용량 보장공제 등 각종 할인과 슈퍼유저 외 특례는 반영하지 않았고, 청구액은 10원 단위 절사 기준의 추정치입니다. 실제 청구액은 한전 고지서를 기준으로 확인하세요.</div>
+  </div>
+</div>
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id);};
+  var T={
+    low:{base:[910,1600,7300],en:[120.0,214.6,307.3],sup:736.2},
+    high:{base:[730,1260,6060],en:[105.0,174.0,242.3],sup:601.3}
+  };
+  function fmt(n){return Math.round(n).toLocaleString('ko-KR');}
+  function won(n){return fmt(n)+'원';}
+  function bill(kwh,season,volt,clim,fuel){
+    kwh=Math.round(kwh);
+    var r={kwh:kwh,stage:0,base:0,energy:0,cf:0,tax:0,total:0};
+    if(kwh<=0)return r;
+    var t=T[volt];
+    var lim=season==='summer'?[300,450]:[200,400];
+    var superOn=(season==='summer'||season==='winter');
+    var e=0,s=1;
+    var a=Math.min(kwh,lim[0]);
+    e+=a*t.en[0];
+    if(kwh>lim[0]){s=2;e+=(Math.min(kwh,lim[1])-lim[0])*t.en[1];}
+    if(kwh>lim[1]){
+      s=3;
+      if(superOn&&kwh>1000){
+        e+=(1000-lim[1])*t.en[2]+(kwh-1000)*t.sup;
+      }else{
+        e+=(kwh-lim[1])*t.en[2];
+      }
+    }
+    r.stage=s;
+    r.base=t.base[s-1];
+    r.energy=Math.floor(e);
+    r.cf=Math.floor(kwh*clim)+Math.floor(kwh*fuel);
+    var sub=r.base+r.energy+r.cf;
+    var vat=Math.round(sub*0.1);
+    var fund=Math.floor(sub*0.027/10)*10;
+    r.tax=vat+fund;
+    r.total=Math.floor((sub+vat+fund)/10)*10;
+    return r;
+  }
+  function num(id){var v=parseFloat($(id).value);return isNaN(v)?NaN:v;}
+  function calc(){
+    var err=$('iac-err');err.style.display='none';
+    var w=num('iac-w'),rate=parseFloat($('iac-rate').value),h=num('iac-h'),d=num('iac-d'),base=num('iac-base');
+    var clim=num('iac-clim'),fuel=num('iac-fuel');
+    if(isNaN(base))base=0;
+    if(isNaN(clim))clim=0;
+    if(isNaN(fuel))fuel=0;
+    if(isNaN(w)||w<=0||isNaN(h)||h<=0||isNaN(d)||d<=0){
+      err.textContent='정격 소비전력, 하루 사용시간, 사용일수를 0보다 크게 입력해 주세요.';err.style.display='block';$('iac-res').style.display='none';return;
+    }
+    if(h>24){err.textContent='하루 사용시간은 24시간을 넘을 수 없습니다.';err.style.display='block';$('iac-res').style.display='none';return;}
+    if(d>31){err.textContent='한 달 사용일수는 31일</div></article></main>
+<footer>© 2026 전기세 계산소 · <a href="https://calc.denis79.com/about.html">소개</a>
+<a href="https://calc.denis79.com/privacy.html">개인정보처리방침</a><a href="https://calc.denis79.com/contact.html">문의</a></footer></body></html>
