@@ -1,0 +1,288 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>에어컨 24시간 틀면 전기세 얼마? 하루·3일·한 달 연속 가동 전기요금 계산기 (벽걸이·스탠드, 한전 누진제 기준) | 전기세 계산소</title><meta name="description" content="에어컨을 24시간 켜 두면 전기세가 얼마나 나오는지 바로 계산합니다. 소비전력(W), 압축기 가동률, 사용 일수, 기존 월 사용량을 넣으면 한전 주택용 누진제 기준으로 에어컨 때문에 늘어나는 요금과 총 청구액을 보여줍니다. 하루·3일·7일·15일·30일 연속 가동 요금">
+<link rel="canonical" href="https://calc.denis79.com/p/2026-12-22-b065ea.html"><style>body{margin:0;font-family:'Pretendard','Malgun Gothic',sans-serif;color:#222;background:#f7f8fb;line-height:1.75}
+header{background:#2d3a8c;color:#fff;padding:18px 20px}header a{color:#fff;text-decoration:none;font-weight:700;font-size:20px}
+header p{margin:4px 0 0;opacity:.85;font-size:14px}main{max-width:820px;margin:0 auto;padding:20px}
+article,.card{background:#fff;border-radius:12px;padding:22px;margin:14px 0;box-shadow:0 1px 3px #0001}
+.card h3{margin:0 0 6px}.card a{color:#2d3a8c;text-decoration:none}.meta{color:#888;font-size:13px}
+table{border-collapse:collapse;width:100%;margin:12px 0}th,td{border:1px solid #e3e5ee;padding:8px}th{background:#eef1ff}
+.disc{background:#fff7e6;border:1px solid #ffd591;padding:10px;border-radius:8px;font-size:14px}
+.prod{border:1px solid #e3e5ee;border-radius:10px;padding:12px;margin:10px 0;display:flex;gap:12px;align-items:center}
+.prod img{width:90px;height:90px;object-fit:cover;border-radius:8px}.btn{display:inline-block;background:#2d3a8c;color:#fff!important;padding:6px 14px;border-radius:6px;text-decoration:none}
+.tool{border:2px solid #2d3a8c;border-radius:12px;padding:16px;margin:14px 0;background:#fbfcff}
+input,select,button{font-size:16px;padding:8px;margin:4px 0;border-radius:6px;border:1px solid #ccd}button{background:#2d3a8c;color:#fff;border:0;cursor:pointer}
+footer{text-align:center;color:#999;font-size:13px;padding:30px}footer a{color:#999;margin:0 6px}</style></head><body>
+<header><a href="https://calc.denis79.com/">전기세 계산소</a><p>가전 모델별 전기요금을 1분 만에 계산해 보세요</p></header>
+<main><article><h1>에어컨 24시간 틀면 전기세 얼마? 하루·3일·한 달 연속 가동 전기요금 계산기 (벽걸이·스탠드, 한전 누진제 기준)</h1><p class=meta>2026-12-22</p><div class="tool"><style>
+.ac24{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans KR","Malgun Gothic",sans-serif;max-width:640px;margin:0 auto;padding:16px;border:1px solid #dbe3ee;border-radius:14px;background:#f8fbff;color:#1f2a37;line-height:1.5;box-sizing:border-box}
+.ac24 *{box-sizing:border-box}
+.ac24 h3{margin:0 0 4px;font-size:20px}
+.ac24 .sub{margin:0 0 14px;font-size:13px;color:#5b6b7f}
+.ac24 label{display:block;font-size:13px;font-weight:700;margin:12px 0 5px}
+.ac24 input[type=number],.ac24 select{width:100%;padding:12px;font-size:16px;border:1px solid #b8c5d6;border-radius:9px;background:#fff}
+.ac24 .row{display:flex;gap:10px}
+.ac24 .row>div{flex:1;min-width:0}
+.ac24 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.ac24 .chip{padding:8px 11px;font-size:13px;border:1px solid #9db4d3;border-radius:20px;background:#fff;color:#1b4f9c;cursor:pointer}
+.ac24 .chip:active{background:#e3eeff}
+.ac24 .hint{font-size:12px;color:#6b7a8d;margin-top:4px}
+.ac24 .btns{display:flex;gap:8px;margin-top:16px}
+.ac24 button.go{flex:2;padding:14px;font-size:16px;font-weight:700;border:0;border-radius:10px;background:#1b6ef3;color:#fff;cursor:pointer}
+.ac24 button.rs{flex:1;padding:14px;font-size:15px;border:1px solid #9db4d3;border-radius:10px;background:#fff;color:#1b4f9c;cursor:pointer}
+.ac24 .res{margin-top:18px;display:none}
+.ac24 .big{background:#1b6ef3;color:#fff;border-radius:12px;padding:16px;text-align:center}
+.ac24 .big .t{font-size:13px;opacity:.9}
+.ac24 .big .n{font-size:30px;font-weight:800;margin:2px 0}
+.ac24 .big .s{font-size:13px;opacity:.95}
+.ac24 .grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.ac24 .box{background:#fff;border:1px solid #dbe3ee;border-radius:10px;padding:10px}
+.ac24 .box .k{font-size:12px;color:#5b6b7f}
+.ac24 .box .v{font-size:17px;font-weight:700}
+.ac24 table{width:100%;border-collapse:collapse;margin-top:8px;font-size:13px;background:#fff}
+.ac24 th,.ac24 td{border:1px solid #dbe3ee;padding:7px 6px;text-align:right}
+.ac24 th{background:#eef3fa;text-align:center}
+.ac24 td:first-child{text-align:left}
+.ac24 h4{margin:16px 0 0;font-size:14px}
+.ac24 .note{margin-top:12px;font-size:12px;color:#6b7a8d}
+.ac24 .warn{margin-top:10px;padding:9px 11px;font-size:13px;background:#fff6e0;border:1px solid #f0d58a;border-radius:8px;color:#6b4e00}
+.ac24 .err{color:#c0262d;font-size:13px;margin-top:10px;display:none}
+@media(max-width:380px){.ac24 .row{flex-direction:column;gap:0}}
+</style>
+
+<div class="ac24" id="ac24">
+  <h3>에어컨 24시간 틀면 전기세 계산기</h3>
+  <p class="sub">한전 주택용 누진제 기준 · 에어컨 때문에 늘어나는 요금과 총 청구액을 계산합니다.</p>
+
+  <label for="ac24_w">에어컨 냉방 소비전력 (W)</label>
+  <input type="number" id="ac24_w" inputmode="numeric" value="1000" min="1" max="10000">
+  <div class="chips">
+    <span class="chip" data-w="500">벽걸이 약 500W</span>
+    <span class="chip" data-w="800">벽걸이 약 800W</span>
+    <span class="chip" data-w="1200">스탠드 약 1,200W</span>
+    <span class="chip" data-w="1800">스탠드 약 1,800W</span>
+    <span class="chip" data-w="2200">투인원 약 2,200W</span>
+  </div>
+  <div class="hint">예시 값입니다. 제품 라벨·에너지효율 라벨의 '냉방 소비전력'(W)으로 바꿔 넣으세요.</div>
+
+  <div class="row">
+    <div>
+      <label for="ac24_h">하루 사용시간</label>
+      <input type="number" id="ac24_h" inputmode="decimal" value="24" min="0.5" max="24" step="0.5">
+    </div>
+    <div>
+      <label for="ac24_d">사용 일수</label>
+      <input type="number" id="ac24_d" inputmode="numeric" value="30" min="1" max="31">
+    </div>
+  </div>
+
+  <label for="ac24_duty">압축기 평균 가동률 (%)</label>
+  <select id="ac24_duty">
+    <option value="100">100% – 계속 최대 가동 (가장 높게 잡은 값)</option>
+    <option value="80">80% – 한여름 열대야·집이 더울 때</option>
+    <option value="60" selected>60% – 일반적인 24시간 가동 추정</option>
+    <option value="40">40% – 설정온도 도달 후 절전 운전</option>
+    <option value="25">25% – 약하게 유지</option>
+  </select>
+  <div class="hint">24시간 켜 둬도 실외기는 계속 최대로 돌지 않습니다. 가동률은 추정치라 실제와 차이가 날 수 있습니다.</div>
+
+  <div class="row">
+    <div>
+      <label for="ac24_base">에어컨 제외 월 사용량 (kWh)</label>
+      <input type="number" id="ac24_base" inputmode="numeric" value="250" min="0" max="3000">
+    </div>
+    <div>
+      <label for="ac24_m">해당 월</label>
+      <select id="ac24_m">
+        <option value="6">6월</option>
+        <option value="7">7월</option>
+        <option value="8" selected>8월</option>
+        <option value="9">9월</option>
+        <option value="5">5월</option>
+        <option value="10">10월</option>
+        <option value="1">1월</option>
+        <option value="2">2월</option>
+        <option value="3">3월</option>
+        <option value="4">4월</option>
+        <option value="11">11월</option>
+        <option value="12">12월</option>
+      </select>
+    </div>
+  </div>
+  <div class="hint">고지서의 지난달 사용량에서 에어컨 사용분을 뺀 대략적인 값을 넣으세요. 7~8월은 누진 구간이 넓어집니다.</div>
+
+  <div class="row">
+    <div>
+      <label for="ac24_v">주택 종류</label>
+      <select id="ac24_v">
+        <option value="low">주택용 저압 (단독·다세대·빌라 등)</option>
+        <option value="high">주택용 고압 (일반 아파트 등)</option>
+      </select>
+    </div>
+    <div>
+      <label for="ac24_f">연료비조정단가 (원/kWh)</label>
+      <input type="number" id="ac24_f" inputmode="decimal" value="5" min="-5" max="10" step="0.1">
+    </div>
+  </div>
+
+  <div class="btns">
+    <button type="button" class="go" id="ac24_go">전기세 계산하기</button>
+    <button type="button" class="rs" id="ac24_rs">초기화</button>
+  </div>
+  <div class="err" id="ac24_err">값을 다시 확인해 주세요. 소비전력·사용시간·일수는 0보다 커야 합니다.</div>
+
+  <div class="res" id="ac24_res">
+    <div class="big">
+      <div class="t" id="ac24_t1"></div>
+      <div class="n" id="ac24_n1"></div>
+      <div class="s" id="ac24_s1"></div>
+    </div>
+    <div class="grid">
+      <div class="box"><div class="k">에어컨 사용 전력량</div><div class="v" id="ac24_kwh"></div></div>
+      <div class="box"><div class="k">하루 평균 추가 요금</div><div class="v" id="ac24_day"></div></div>
+      <div class="box"><div class="k">에어컨 포함 총 청구액</div><div class="v" id="ac24_tot"></div></div>
+      <div class="box"><div class="k">에어컨 없을 때 청구액</div><div class="v" id="ac24_nob"></div></div>
+      <div class="box"><div class="k">월 총 사용량 / 적용 구간</div><div class="v" id="ac24_stage"></div></div>
+      <div class="box"><div class="k">에어컨 1시간 평균 요금</div><div class="v" id="ac24_hr"></div></div>
+    </div>
+    <div class="warn" id="ac24_warn" style="display:none"></div>
+
+    <h4>24시간 연속 가동 기간별 추가 요금</h4>
+    <table id="ac24_tb1"><thead><tr><th>기간</th><th>사용 전력량</th><th>추가 전기세</th></tr></thead><tbody></tbody></table>
+
+    <h4>하루 사용시간별 비교 (같은 일수 기준)</h4>
+    <table id="ac24_tb2"><thead><tr><th>하루 사용</th><th>월 전력량</th><th>추가 전기세</th></tr></thead><tbody></tbody></table>
+
+    <div class="note">※ 기본요금·전력량요금(누진 3단계)·기후환경요금(9원/kWh)·연료비조정요금을 더한 뒤 부가세 10%, 전력산업기반기금 2.7%를 붙이고 10원 미만을 버리는 방식입니다. 추가 요금은 '에어컨 포함 청구액 − 에어컨 없는 청구액'이며, 복지·대가족 할인, 요금 개편은 반영하지 않은 참고용 추정치입니다.</div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var RATE={
+    low:{b:[910,1600,7300],p:[1200,2146,3073],s:7362},
+    high:{b:[730,1260,6060],p:[1050,1740,2423],s:6013}
+  };
+  function won(n){return Math.round(n).toLocaleString('ko-KR')+'원'}
+  function num(n,d){return (Math.round(n*Math.pow(10,d))/Math.pow(10,d)).toLocaleString('ko-KR',{maximumFractionDigits:d})}
+  function bill(kwh,month,volt,fuel){
+    kwh=Math.max(0,Math.round(kwh));
+    var R=RATE[volt];
+    var summer=(month===7||month===8);
+    var superOn=(month===7||month===8||month===12||month===1||month===2);
+    var l1=summer?300:200,l2=summer?450:400;
+    var base,e10=0,stage;
+    if(kwh<=l1){stage=1;base=R.b[0];e10=kwh*R.p[0];}
+    else if(kwh<=l2){stage=2;base=R.b[1];e10=l1*R.p[0]+(kwh-l1)*R.p[1];}
+    else{
+      stage=3;base=R.b[2];
+      e10=l1*R.p[0]+(l2-l1)*R.p[1];
+      if(superOn&&kwh>1000){e10+=(1000-l2)*R.p[2]+(kwh-1000)*R.s;stage=4;}
+      else{e10+=(kwh-l2)*R.p[2];}
+    }
+    var energy=Math.floor(e10/10+1e-9);
+    var climate=Math.floor(kwh*9);
+    var fuelc=Math.trunc(kwh*fuel);
+    var sum=base+energy+climate+fuelc;
+    var vat=Math.round(sum*0.1);
+    var fund=Math.floor(sum*0.027/10+1e-9)*10;
+    var total=Math.floor((sum+vat+fund)/10)*10;
+    return {total:total,stage:stage,kwh:kwh,l1:l1,l2:l2};
+  }
+  function addon(base,ac,month,volt,fuel){
+    return bill(base+ac,month,volt,fuel).total-bill(base,month,volt,fuel).total;
+  }
+  function read(){
+    return {
+      w:parseFloat($('ac24_w').value),
+      h:parseFloat($('ac24_h').value),
+      d:parseFloat($('ac24_d').value),
+      duty:parseFloat($('ac24_duty').value)/100,
+      base:parseFloat($('ac24_base').value)||0,
+      m:parseInt($('ac24_m').value,10),
+      v:$('ac24_v').value,
+      f:isNaN(parseFloat($('ac24_f').value))?5:parseFloat($('ac24_f').value)
+    };
+  }
+  function calc(){
+    var x=read();
+    var err=$('ac24_err');
+    if(!(x.w>0)||!(x.h>0)||x.h>24||!(x.d>0)||x.d>31||x.base<0){
+      err.style.display='block';$('ac24_res').style.display='none';return;
+    }
+    err.style.display='none';
+    var perHour=x.w/1000*x.duty;
+    var acKwh=perHour*x.h*x.d;
+    var b0=bill(x.base,x.m,x.v,x.f);
+    var b1=bill(x.base+acKwh,x.m,x.v,x.f);
+    var add=b1.total-b0.total;
+    var stageName=['','1단계','2단계','3단계','3단계+1,000kWh 초과'][b1.stage];
+    var label=(x.h===24?'에어컨을 24시간 ':'에어컨을 하루 '+num(x.h,1)+'시간 ')+num(x.d,0)+'일 틀면';
+    $('ac24_t1').textContent=label+' 추가 전기세';
+    $('ac24_n1').textContent='약 '+won(add);
+    $('ac24_s1').textContent='하루 평균 약 '+won(add/x.d)+' · 에어컨 사용 '+num(acKwh,1)+'kWh';
+    $('ac24_kwh').textContent=num(acKwh,1)+' kWh';
+    $('ac24_day').textContent=won(add/x.d);
+    $('ac24_tot').textContent=won(b1.total);
+    $('ac24_nob').textContent=won(b0.total);
+    $('ac24_stage').textContent=num(b1.kwh,0)+'kWh / '+stageName;
+    $('ac24_hr').textContent=won(add/(x.h*x.d));
+    var warn=$('ac24_warn');
+    if(b1.stage>b0.stage){
+      warn.style.display='block';
+      warn.textContent='에어컨 때문에 누진 구간이 '+['','1단계','2단계','3단계','3단계'][b0.stage]+'에서 '+['','1단계','2단계','3단계','3단계(1,000kWh 초과분 포함)'][b1.stage]+'로 올라갑니다. 구간이 오르면 기본요금이 바뀌고 초과분 단가도 올라 추가 요금이 커집니다.';
+    }else{warn.style.display='none';}
+    // table1
+    var days=[1,3,7,15,30],tb1='';
+    for(var i=0;i<days.length;i++){
+      var kk=x.w/1000*x.duty*24*days[i];
+      tb1+='<tr><td>24시간 × '+days[i]+'일</td><td>'+num(kk,1)+' kWh</td><td>'+won(addon(x.base,kk,x.m,x.v,x.f))+'</td></tr>';
+    }
+    $('ac24_tb1').getElementsByTagName('tbody')[0].innerHTML=tb1;
+    var hrs=[4,8,12,24],tb2='';
+    for(var j=0;j<hrs.length;j++){
+      var k2=x.w/1000*x.duty*hrs[j]*x.d;
+      tb2+='<tr><td>하루 '+hrs[j]+'시간</td><td>'+num(k2,1)+' kWh</td><td>'+won(addon(x.base,k2,x.m,x.v,x.f))+'</td></tr>';
+    }
+    $('ac24_tb2').getElementsByTagName('tbody')[0].innerHTML=tb2;
+    $('ac24_res').style.display='block';
+  }
+  $('ac24_go').addEventListener('click',calc);
+  $('ac24_rs').addEventListener('click',function(){
+    $('ac24_w').value=1000;$('ac24_h').value=24;$('ac24_d').value=30;
+    $('ac24_duty').value='60';$('ac24_base').value=250;$('ac24_m').value='8';
+    $('ac24_v').value='low';$('ac24_f').value=5;
+    $('ac24_res').style.display='none';$('ac24_err').style.display='none';
+  });
+  var chips=document.querySelectorAll('#ac24 .chip');
+  for(var c=0;c<chips.length;c++){
+    chips[c].addEventListener('click',function(){
+      $('ac24_w').value=this.getAttribute('data-w');calc();
+    });
+  }
+  var ins=document.querySelectorAll('#ac24 input,#ac24 select');
+  for(var q=0;q<ins.length;q++){
+    ins[q].addEventListener('keydown',function(e){if(e.key==='Enter'){calc();}});
+  }
+})();
+</script></div><h2>이 계산기 사용법</h2>
+<p>에어컨을 24시간 켜 두면 전기세가 얼마나 나올지 궁금할 때 쓰는 도구입니다. 아래 순서로 입력하고 '전기세 계산하기'를 누르세요.</p>
+<ul>
+<li><strong>냉방 소비전력(W)</strong>: 에어컨 본체 라벨이나 에너지소비효율 라벨에 적힌 값을 넣습니다. 모르면 위의 예시 버튼(벽걸이·스탠드·투인원)으로 시작해 보세요.</li>
+<li><strong>하루 사용시간·사용 일수</strong>: 24시간 연속 가동이면 24, 한 달 내내라면 30을 입력합니다.</li>
+<li><strong>압축기 평균 가동률</strong>: 에어컨은 24시간 켜 두어도 실외기가 계속 최대 출력으로 돌지는 않습니다. 기본값은 60%이며, 집이 덥거나 노후 제품이면 높게, 인버터 제품을 절전 운전하면 낮게 고르세요. 이 값은 추정치입니다.</li>
+<li><strong>에어컨 제외 월 사용량</strong>: 한전 고지서의 평소 사용량(kWh)에서 에어컨 사용분을 뺀 값입니다. 누진제 때문에 평소 사용량이 많을수록 같은 에어컨도 추가 요금이 커집니다.</li>
+<li><strong>해당 월·주택 종류</strong>: 7~8월은 누진 구간이 300kWh·450kWh로 넓어집니다. 아파트 등 고압 수전 세대는 '주택용 고압'을 고르세요.</li>
+</ul>
+<p>결과에는 에어컨 때문에 늘어나는 전기세, 에어컨 포함 총 청구액, 하루 평균 추가 요금, 1시간당 평균 요금이 나옵니다. 24시간 연속 가동 기간별 표와 하루 사용시간별 비교 표도 함께 확인할 수 있습니다.</p>
+
+<h2>계산 기준 (한전 주택용 전기요금)</h2>
+<p>주택용 전기요금은 기본요금, 전력량요금(누진 3단계), 기후환경요금, 연료비조정요금을 더하고 부가가치세와 전력산업기반기금을 붙여 계산합니다. 이 도구에 적용한 값은 다음과 같습니다.</p>
+<ul>
+<li><strong>저압</strong> 기본요금: 200kWh 이하 910원, 201~400kWh 1,600원, 400kWh 초과 7,300원. 전력량요금은 구간별로 kWh당 120.0원, 214.6원, 307.3원입니다.</li>
+<li><strong>고압</strong> 기본요금: 730원, 1,260원, 6,060원. 전력량요금은 kWh당 105.0원, 174.0원, 242.3원입니다.</li>
+<li>구간 경계는 기타 계절 200kWh·400kWh, 7~8월 300kWh·450kWh입니다. 7~8월과 12~2월에 1,000kWh를 넘으면 초과분에 슈퍼유저 단가(저압 736.2원, 고압 601.3원)를 적용합니다.</li>
+<li>기후환경요금은 kWh당 9원, 연료비조정요금은 kWh당 +5원입니다. 한전은 2027년 1분기 연료비 조정단가를 +5원</article></main>
+<footer>© 2026 전기세 계산소 · <a href="https://calc.denis79.com/about.html">소개</a>
+<a href="https://calc.denis79.com/privacy.html">개인정보처리방침</a><a href="https://calc.denis79.com/contact.html">문의</a></footer></body></html>
